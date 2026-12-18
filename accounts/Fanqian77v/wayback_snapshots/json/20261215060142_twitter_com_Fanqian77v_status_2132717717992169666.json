@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2132421975218020619",
+    "created_at": "2026-12-15T06:01:42.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T07:01:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132717717992169666"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2119523114925035520",
+          "start": 0,
+          "username": "Riana2la"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132717717992169666",
+    "in_reply_to_user_id": "2119523114925035520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132495267219788046",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Riana2la 寿衣也不暖和"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2132421975218020619",
+        "created_at": "2026-12-15T06:01:42.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T07:01:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132717717992169666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2119523114925035520",
+              "start": 0,
+              "username": "Riana2la"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132717717992169666",
+        "in_reply_to_user_id": "2119523114925035520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132495267219788046",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Riana2la 寿衣也不暖和"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119523114925035520",
+        "conversation_id": "2132421975218020619",
+        "created_at": "2026-12-14T15:17:46.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T16:17:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132495267219788046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1773143737423847424",
+              "start": 0,
+              "username": "Fanqian77v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132495267219788046",
+        "in_reply_to_user_id": "1773143737423847424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132421975218020619",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fanqian77v 寿衣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132717717992169666",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 156,
+          "like_count": 1744,
+          "listed_count": 0,
+          "media_count": 180,
+          "tweet_count": 1250
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T20:12:53.000Z",
+        "description": "本人身份证231025200205160612\n  09  生物男  自伤 戒o 泛性恋",
+        "id": "2119523114925035520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132682666294026744",
+        "name": "OD圈的神",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119523114925035520/1797168886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132482683293032448/2x9_zflM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 196,
+          "like_count": 890,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 271
+        },
+        "url": "",
+        "username": "Riana2la",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

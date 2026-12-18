@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129515789841797121"
+      ],
+      "media_source_tweet_id": [
+        "2129515852215308658"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2133371964509356508",
+    "created_at": "2026-12-17T01:21:27.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T02:21:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133371964509356508"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1756295197749645312",
+          "start": 3,
+          "username": "David6530917444"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7PWi4IYLX0",
+          "end": 85,
+          "expanded_url": "https://x.com/David6530917444/status/2129515852215308658/photo/1",
+          "media_key": "3_2129515789841797121",
+          "start": 62,
+          "url": "https://t.co/7PWi4IYLX0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133371964509356508",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129515789841797121"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129515852215308658",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @David6530917444: 这里是小泪，沉淀已久堂堂归来\n自我介绍看p1，求求你们过门🥺\n欢迎女宝互fo互转 https://t.co/7PWi4IYLX0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2129515789841797121",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2PVAUbEAEBYXW.jpg",
+        "width": 1440
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129515802055639040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2PVt0bgAAA89N.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2656,
+        "media_key": "3_2129515823673016320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2PW-WagAAVuoE.jpg",
+        "width": 1472
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129515838135009280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2PX0ObAAAvcWk.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129515789841797121"
+          ],
+          "media_source_tweet_id": [
+            "2129515852215308658"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2133371964509356508",
+        "created_at": "2026-12-17T01:21:27.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:21:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133371964509356508"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1756295197749645312",
+              "start": 3,
+              "username": "David6530917444"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7PWi4IYLX0",
+              "end": 85,
+              "expanded_url": "https://x.com/David6530917444/status/2129515852215308658/photo/1",
+              "media_key": "3_2129515789841797121",
+              "start": 62,
+              "url": "https://t.co/7PWi4IYLX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133371964509356508",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129515789841797121"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129515852215308658",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @David6530917444: 这里是小泪，沉淀已久堂堂归来\n自我介绍看p1，求求你们过门🥺\n欢迎女宝互fo互转 https://t.co/7PWi4IYLX0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129515789841797121",
+            "3_2129515802055639040",
+            "3_2129515823673016320",
+            "3_2129515838135009280"
+          ]
+        },
+        "author_id": "1756295197749645312",
+        "conversation_id": "2129515852215308658",
+        "created_at": "2026-12-06T09:58:38.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:58:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129515852215308658"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7PWi4IYLX0",
+              "end": 64,
+              "expanded_url": "https://x.com/David6530917444/status/2129515852215308658/photo/1",
+              "media_key": "3_2129515789841797121",
+              "start": 41,
+              "url": "https://t.co/7PWi4IYLX0"
+            },
+            {
+              "display_url": "pic.x.com/7PWi4IYLX0",
+              "end": 64,
+              "expanded_url": "https://x.com/David6530917444/status/2129515852215308658/photo/2",
+              "media_key": "3_2129515802055639040",
+              "start": 41,
+              "url": "https://t.co/7PWi4IYLX0"
+            },
+            {
+              "display_url": "pic.x.com/7PWi4IYLX0",
+              "end": 64,
+              "expanded_url": "https://x.com/David6530917444/status/2129515852215308658/photo/3",
+              "media_key": "3_2129515823673016320",
+              "start": 41,
+              "url": "https://t.co/7PWi4IYLX0"
+            },
+            {
+              "display_url": "pic.x.com/7PWi4IYLX0",
+              "end": 64,
+              "expanded_url": "https://x.com/David6530917444/status/2129515852215308658/photo/4",
+              "media_key": "3_2129515838135009280",
+              "start": 41,
+              "url": "https://t.co/7PWi4IYLX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129515852215308658",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129515789841797121"
+          },
+          {
+            "media_key": "3_2129515802055639040"
+          },
+          {
+            "media_key": "3_2129515823673016320"
+          },
+          {
+            "media_key": "3_2129515838135009280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1402,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "这里是小泪，沉淀已久堂堂归来\n自我介绍看p1，求求你们过门🥺\n欢迎女宝互fo互转 https://t.co/7PWi4IYLX0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133371964509356508",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 412,
+          "following_count": 157,
+          "like_count": 1754,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 1267
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-10T12:33:17.000Z",
+        "description": "🚪52/88/188/288/520，问坐标10r视频验证20r，过🚪不退，详细看简介p1，洲瓦陪玩请来找我！",
+        "id": "1756295197749645312",
+        "is_identity_verified": false,
+        "location": "Fuchu-shi, Tokyo",
+        "most_recent_tweet_id": "2133278560584634564",
+        "name": "灰忧泪",
+        "pinned_tweet_id": "2129515852215308658",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756295197749645312/1796419596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128865940905586688/viYb8QUb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 16,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 57
+        },
+        "url": "",
+        "username": "David6530917444",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

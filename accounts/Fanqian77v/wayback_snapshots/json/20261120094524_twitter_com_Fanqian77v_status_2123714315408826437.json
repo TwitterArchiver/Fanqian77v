@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2123473164261048533",
+    "created_at": "2026-11-20T09:45:24.000Z",
+    "display_text_range": [
+      16,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T10:45:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123714315408826437"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1960185973465067520",
+          "start": 0,
+          "username": "pxy2tl0iu84268"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123714315408826437",
+    "in_reply_to_user_id": "1960185973465067520",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123701899899920432",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pxy2tl0iu84268 嚎！已经在调整作息了嘿嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2123473164261048533",
+        "created_at": "2026-11-20T09:45:24.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:45:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123714315408826437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1960185973465067520",
+              "start": 0,
+              "username": "pxy2tl0iu84268"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123714315408826437",
+        "in_reply_to_user_id": "1960185973465067520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123701899899920432",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pxy2tl0iu84268 嚎！已经在调整作息了嘿嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1960185973465067520",
+        "conversation_id": "2123473164261048533",
+        "created_at": "2026-11-20T08:56:04.000Z",
+        "display_text_range": [
+          12,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T09:56:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123701899899920432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1773143737423847424",
+              "start": 0,
+              "username": "Fanqian77v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123701899899920432",
+        "in_reply_to_user_id": "1773143737423847424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123687513030361268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fanqian77v 好可怕！还是多睡会吧Σ(ﾟДﾟ) ⚡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123714315408826437",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 144,
+          "like_count": 1682,
+          "listed_count": 0,
+          "media_count": 164,
+          "tweet_count": 1153
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-26T03:42:14.000Z",
+        "description": "可以叫我小夜/Nami，什么都发（看心情\n焦虑/双向/自伤/重加工/次抛脸/情绪不稳定  原来的号挂了，这是我的碎碎念空间～\n主动互动是因为喜欢你，欢迎互fo，同类尤其是女孩子我都会回，我很温良\n匿名纸条：https://t.co/E2vsCsPaPe 请找我玩",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nighttide/pix",
+                "end": 126,
+                "expanded_url": "https://ngl.link/nighttide/pix",
+                "start": 103,
+                "url": "https://t.co/E2vsCsPaPe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nighttide/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nighttide/pix",
+                "start": 0,
+                "url": "https://t.co/E2vsCsPaPe"
+              }
+            ]
+          }
+        },
+        "id": "1960185973465067520",
+        "is_identity_verified": false,
+        "location": "1.8KM",
+        "most_recent_tweet_id": "2123702420257771640",
+        "name": "NighttideOo",
+        "pinned_tweet_id": "2104125220173062551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1960185973465067520/1794072959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119121697211396096/g4auOamh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 70,
+          "like_count": 2209,
+          "listed_count": 2,
+          "media_count": 95,
+          "tweet_count": 923
+        },
+        "url": "https://t.co/E2vsCsPaPe",
+        "username": "pxy2tl0iu84268",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

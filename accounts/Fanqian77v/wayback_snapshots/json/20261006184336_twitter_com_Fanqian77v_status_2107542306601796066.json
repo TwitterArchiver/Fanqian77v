@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107420215558672384",
+        "3_2107420215546195968"
+      ],
+      "media_source_tweet_id": [
+        "2107420259301069071",
+        "2107420259301069071"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2107542306601796066",
+    "created_at": "2026-10-06T18:43:36.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T19:43:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107542306601796066"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2105956425201754112",
+          "start": 3,
+          "username": "wtq3oe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fTOptiaZDR",
+          "end": 131,
+          "expanded_url": "https://x.com/wtq3oe/status/2107420259301069071/video/1",
+          "media_key": "13_2107420215558672384",
+          "start": 108,
+          "url": "https://t.co/fTOptiaZDR"
+        },
+        {
+          "display_url": "pic.x.com/fTOptiaZDR",
+          "end": 131,
+          "expanded_url": "https://x.com/wtq3oe/status/2107420259301069071/video/1",
+          "media_key": "3_2107420215546195968",
+          "start": 108,
+          "url": "https://t.co/fTOptiaZDR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107542306601796066",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2107420215558672384"
+      },
+      {
+        "media_key": "3_2107420215546195968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107420259301069071",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wtq3oe: 你们好我是猫猫 半年多没见了 考虑很久决定重新玩 之前的号因为不明原因封了 这半年跟家里彻底闹掰自己搬出来住 只想找回以前的粉丝我很想你们 有人喜欢猫猫也可以过🚪 私信都会看 欢迎宝宝们互转 https://t.co/fTOptiaZDR"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8100,
+        "height": 1920,
+        "media_key": "13_2107420215558672384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107420215558672384/img/0WcR0MNWSjVVXWJS.jpg",
+        "public_metrics": {
+          "view_count": 12
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107420215558672384/vid/avc1/480x852/GgWAswjI9IOrA3gN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107420215558672384/pl/HlYn5-Z9afFzejtb.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107420215558672384/vid/avc1/1080x1920/DnYfRANxuzf0fkU6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107420215558672384/vid/avc1/720x1280/lMirkX5DX98c9t1D.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107420215558672384/vid/avc1/320x568/ksKuGA6wksWa1gpc.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 992,
+        "media_key": "3_2107420215546195968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8PhTwbsAA_Us1.jpg",
+        "width": 929
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107420215558672384",
+            "3_2107420215546195968"
+          ],
+          "media_source_tweet_id": [
+            "2107420259301069071",
+            "2107420259301069071"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2107542306601796066",
+        "created_at": "2026-10-06T18:43:36.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T19:43:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107542306601796066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2105956425201754112",
+              "start": 3,
+              "username": "wtq3oe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fTOptiaZDR",
+              "end": 131,
+              "expanded_url": "https://x.com/wtq3oe/status/2107420259301069071/video/1",
+              "media_key": "13_2107420215558672384",
+              "start": 108,
+              "url": "https://t.co/fTOptiaZDR"
+            },
+            {
+              "display_url": "pic.x.com/fTOptiaZDR",
+              "end": 131,
+              "expanded_url": "https://x.com/wtq3oe/status/2107420259301069071/video/1",
+              "media_key": "3_2107420215546195968",
+              "start": 108,
+              "url": "https://t.co/fTOptiaZDR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107542306601796066",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107420215558672384"
+          },
+          {
+            "media_key": "3_2107420215546195968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107420259301069071",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wtq3oe: 你们好我是猫猫 半年多没见了 考虑很久决定重新玩 之前的号因为不明原因封了 这半年跟家里彻底闹掰自己搬出来住 只想找回以前的粉丝我很想你们 有人喜欢猫猫也可以过🚪 私信都会看 欢迎宝宝们互转 https://t.co/fTOptiaZDR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107420215558672384",
+            "3_2107420215546195968"
+          ]
+        },
+        "author_id": "2105956425201754112",
+        "conversation_id": "2107420259301069071",
+        "created_at": "2026-10-06T10:38:38.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107420259301069071"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fTOptiaZDR",
+              "end": 119,
+              "expanded_url": "https://x.com/wtq3oe/status/2107420259301069071/video/1",
+              "media_key": "13_2107420215558672384",
+              "start": 96,
+              "url": "https://t.co/fTOptiaZDR"
+            },
+            {
+              "display_url": "pic.x.com/fTOptiaZDR",
+              "end": 119,
+              "expanded_url": "https://x.com/wtq3oe/status/2107420259301069071/video/1",
+              "media_key": "3_2107420215546195968",
+              "start": 96,
+              "url": "https://t.co/fTOptiaZDR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107420259301069071",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107420215558672384"
+          },
+          {
+            "media_key": "3_2107420215546195968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "你们好我是猫猫 半年多没见了 考虑很久决定重新玩 之前的号因为不明原因封了 这半年跟家里彻底闹掰自己搬出来住 只想找回以前的粉丝我很想你们 有人喜欢猫猫也可以过🚪 私信都会看 欢迎宝宝们互转 https://t.co/fTOptiaZDR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5L7R"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107542306601796066",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 232,
+          "following_count": 131,
+          "like_count": 1498,
+          "listed_count": 0,
+          "media_count": 143,
+          "tweet_count": 935
+        },
+        "url": "https://t.co/qEw2Yt5L7R",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T09:43:18.000Z",
+        "description": "前世2500fo\n只想找回以前的粉丝\n喜欢我的可以过🚪 不卖惨 不嗑药 普通人\n私信都会回",
+        "id": "2105956425201754112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107421208304402534",
+        "name": "猫猫璇2.0",
+        "pinned_tweet_id": "2107420259301069071",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105956425201754112/1791280923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107410983618797570/TS-0ufxZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "wtq3oe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

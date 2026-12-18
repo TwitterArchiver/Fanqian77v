@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2113550632070349252",
+    "created_at": "2026-10-23T14:17:20.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T15:17:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113635888949584350"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2013866507793793024",
+          "start": 0,
+          "username": "Nakg1Lovely"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113635888949584350",
+    "in_reply_to_user_id": "2013866507793793024",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113635720820822491",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nakg1Lovely 嘿嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2113550632070349252",
+        "created_at": "2026-10-23T14:17:20.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:17:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113635888949584350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2013866507793793024",
+              "start": 0,
+              "username": "Nakg1Lovely"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113635888949584350",
+        "in_reply_to_user_id": "2013866507793793024",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113635720820822491",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nakg1Lovely 嘿嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013866507793793024",
+        "conversation_id": "2113550632070349252",
+        "created_at": "2026-10-23T14:16:39.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:16:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113635720820822491"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1773143737423847424",
+              "start": 0,
+              "username": "Fanqian77v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113635720820822491",
+        "in_reply_to_user_id": "1773143737423847424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113550632070349252",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fanqian77v 好美"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5L7R"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113635888949584350",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 138,
+          "like_count": 1610,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 1107
+        },
+        "url": "https://t.co/qEw2Yt5L7R",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T06:50:06.000Z",
+        "description": "感谢喜欢感谢关注( ๑ ᴖ ᴈ ᴖ)ᴖ ᴑ ᴖ๑)\n闺蜜@KittyTwTDoll 防丢失@Bandge_Takumi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 28,
+                "username": "KittyTwTDoll"
+              },
+              {
+                "end": 59,
+                "start": 45,
+                "username": "Bandge_Takumi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nakg1lovely/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nakg1lovely/pub",
+                "start": 0,
+                "url": "https://t.co/jptFCvzOj3"
+              }
+            ]
+          }
+        },
+        "id": "2013866507793793024",
+        "is_identity_verified": false,
+        "location": "提问箱➡️",
+        "most_recent_tweet_id": "2113635887435379179",
+        "name": "弹珠口袋",
+        "pinned_tweet_id": "2104387796584776026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013866507793793024/1788841621",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104538972215222272/da65HKn8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2065,
+          "following_count": 63,
+          "like_count": 28,
+          "listed_count": 2,
+          "media_count": 338,
+          "tweet_count": 4429
+        },
+        "url": "https://t.co/jptFCvzOj3",
+        "username": "Nakg1Lovely",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

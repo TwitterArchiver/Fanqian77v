@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2120578851726127418",
+    "created_at": "2026-11-11T18:06:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:06:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120578851726127418"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 118,
+          "start": 115,
+          "tag": "门槛"
+        },
+        {
+          "end": 123,
+          "start": 119,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 129,
+          "start": 124,
+          "tag": "女大学生"
+        },
+        {
+          "end": 135,
+          "start": 130,
+          "tag": "小狗日记"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2115141945752506368",
+          "start": 3,
+          "username": "uuln7o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120578851726127418",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120362163311460825",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uuln7o: 我是UU 重生转世 不要再炸我号了\n脾气很好 不要欺负我 我是极度玻璃心T…T\n极度缺钱 请多多投喂我宠爱我吧( ᵒ̴̶̷ ^ ᵒ̴̶̷ )\n我会好好对待入我🚪的哥哥 \n欢迎女孩子找我互fo互转՞･∞･՞\n#门槛 #门槛妹 #女大学生 #小狗日记 htt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1257,
+        "media_key": "3_2120362141337473024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW0KIiWbUAAxZlb.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1505,
+        "media_key": "3_2120362141287137280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW0KIiKbQAABCfg.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2120362141341663232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW0KIiXbQAAZN4c.jpg",
+        "width": 703
+      },
+      {
+        "height": 733,
+        "media_key": "3_2120362141341638656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW0KIiXa4AATVrc.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2120578851726127418",
+        "created_at": "2026-11-11T18:06:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:06:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120578851726127418"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 118,
+              "start": 115,
+              "tag": "门槛"
+            },
+            {
+              "end": 123,
+              "start": 119,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 129,
+              "start": 124,
+              "tag": "女大学生"
+            },
+            {
+              "end": 135,
+              "start": 130,
+              "tag": "小狗日记"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2115141945752506368",
+              "start": 3,
+              "username": "uuln7o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120578851726127418",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120362163311460825",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uuln7o: 我是UU 重生转世 不要再炸我号了\n脾气很好 不要欺负我 我是极度玻璃心T…T\n极度缺钱 请多多投喂我宠爱我吧( ᵒ̴̶̷ ^ ᵒ̴̶̷ )\n我会好好对待入我🚪的哥哥 \n欢迎女孩子找我互fo互转՞･∞･՞\n#门槛 #门槛妹 #女大学生 #小狗日记 htt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120362141337473024",
+            "3_2120362141287137280",
+            "3_2120362141341663232",
+            "3_2120362141341638656"
+          ]
+        },
+        "author_id": "2115141945752506368",
+        "conversation_id": "2120362163311460825",
+        "created_at": "2026-11-11T03:45:08.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T04:45:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120362163311460825"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 106,
+              "start": 103,
+              "tag": "门槛"
+            },
+            {
+              "end": 111,
+              "start": 107,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 117,
+              "start": 112,
+              "tag": "女大学生"
+            },
+            {
+              "end": 123,
+              "start": 118,
+              "tag": "小狗日记"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FpAbb1D2sO",
+              "end": 147,
+              "expanded_url": "https://x.com/Bkg0g/status/2120362163311460825/photo/1",
+              "media_key": "3_2120362141337473024",
+              "start": 124,
+              "url": "https://t.co/FpAbb1D2sO"
+            },
+            {
+              "display_url": "pic.x.com/FpAbb1D2sO",
+              "end": 147,
+              "expanded_url": "https://x.com/Bkg0g/status/2120362163311460825/photo/1",
+              "media_key": "3_2120362141287137280",
+              "start": 124,
+              "url": "https://t.co/FpAbb1D2sO"
+            },
+            {
+              "display_url": "pic.x.com/FpAbb1D2sO",
+              "end": 147,
+              "expanded_url": "https://x.com/Bkg0g/status/2120362163311460825/photo/1",
+              "media_key": "3_2120362141341663232",
+              "start": 124,
+              "url": "https://t.co/FpAbb1D2sO"
+            },
+            {
+              "display_url": "pic.x.com/FpAbb1D2sO",
+              "end": 147,
+              "expanded_url": "https://x.com/Bkg0g/status/2120362163311460825/photo/1",
+              "media_key": "3_2120362141341638656",
+              "start": 124,
+              "url": "https://t.co/FpAbb1D2sO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120362163311460825",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120362141337473024"
+          },
+          {
+            "media_key": "3_2120362141287137280"
+          },
+          {
+            "media_key": "3_2120362141341663232"
+          },
+          {
+            "media_key": "3_2120362141341638656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 400,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我是UU 重生转世 不要再炸我号了\n脾气很好 不要欺负我 我是极度玻璃心T…T\n极度缺钱 请多多投喂我宠爱我吧( ᵒ̴̶̷ ^ ᵒ̴̶̷ )\n我会好好对待入我🚪的哥哥 \n欢迎女孩子找我互fo互转՞･∞･՞\n#门槛 #门槛妹 #女大学生 #小狗日记 https://t.co/FpAbb1D2sO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120578851726127418",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 359,
+          "following_count": 149,
+          "like_count": 1679,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1128
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T18:03:06.000Z",
+        "description": "真实女推 支持口令跟赞赏码入门 支持验证20r 坐标10r 接线下 课表在置顶 入门的都是我主人",
+        "id": "2115141945752506368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120550691148353928",
+        "name": "uu",
+        "pinned_tweet_id": "2120362163311460825",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115141945752506368/1793352700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115142918759747584/rzGfCppd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 7,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "uuln7o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

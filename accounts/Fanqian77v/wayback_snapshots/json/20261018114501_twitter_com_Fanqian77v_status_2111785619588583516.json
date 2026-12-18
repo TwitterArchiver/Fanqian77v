@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2111785619588583516",
+    "created_at": "2026-10-18T11:45:01.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:45:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111785619588583516"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ririnka23333/s…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/ririnka23333/status/2111593270665257364",
+          "start": 9,
+          "url": "https://t.co/WWH39fvLuN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111785619588583516",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111593270665257364",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的眼睛被强碱了 https://t.co/WWH39fvLuN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2111785619588583516",
+        "created_at": "2026-10-18T11:45:01.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:45:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111785619588583516"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ririnka23333/s…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/ririnka23333/status/2111593270665257364",
+              "start": 9,
+              "url": "https://t.co/WWH39fvLuN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111785619588583516",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111593270665257364",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的眼睛被强碱了 https://t.co/WWH39fvLuN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084631649321656320",
+        "conversation_id": "2111593270665257364",
+        "created_at": "2026-10-17T23:00:41.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T00:00:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111593270665257364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jasonrowstron/…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/jasonrowstron/status/2111260899302330605",
+              "start": 4,
+              "url": "https://t.co/smjPIi3Z7E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111593270665257364",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 344,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111260899302330605",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我他妈 https://t.co/smjPIi3Z7E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111785619588583516",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301,
+          "following_count": 141,
+          "like_count": 1573,
+          "listed_count": 0,
+          "media_count": 159,
+          "tweet_count": 1060
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-04T13:26:05.000Z",
+        "description": "你可真笨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ririririnka0808",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ririririnka0808",
+                "start": 0,
+                "url": "https://t.co/p3TFnzKOoX"
+              }
+            ]
+          }
+        },
+        "id": "2084631649321656320",
+        "is_identity_verified": false,
+        "location": "提问箱－＞",
+        "most_recent_tweet_id": "2111746709957362094",
+        "name": "RirinkanoSuika",
+        "pinned_tweet_id": "2106676593532035438",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084631649321656320/1786277163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104908024414449664/loGIl3MN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 104,
+          "like_count": 264,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 446
+        },
+        "url": "https://t.co/p3TFnzKOoX",
+        "username": "Ririnka23333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

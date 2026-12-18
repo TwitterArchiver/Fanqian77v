@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2127634705428390052",
+    "created_at": "2026-12-01T07:15:35.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T08:15:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127662882657800221"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1898242283780423681",
+          "start": 0,
+          "username": "angelmomoko_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127662882657800221",
+    "in_reply_to_user_id": "1898242283780423681",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127634705428390052",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@angelmomoko_ 好帅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2127634649598029824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbgcO0acAAn01N.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2127634705428390052",
+        "created_at": "2026-12-01T07:15:35.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:15:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127662882657800221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1898242283780423681",
+              "start": 0,
+              "username": "angelmomoko_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127662882657800221",
+        "in_reply_to_user_id": "1898242283780423681",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127634705428390052",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@angelmomoko_ 好帅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127634649598029824"
+          ]
+        },
+        "author_id": "1898242283780423681",
+        "conversation_id": "2127634705428390052",
+        "created_at": "2026-12-01T05:23:37.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:23:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127634705428390052"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Eovg3TfSyJ",
+              "end": 27,
+              "expanded_url": "https://x.com/angelmomoko_/status/2127634705428390052/photo/1",
+              "media_key": "3_2127634649598029824",
+              "start": 4,
+              "url": "https://t.co/Eovg3TfSyJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127634705428390052",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127634649598029824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 169,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "烟熏中 https://t.co/Eovg3TfSyJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127662882657800221",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 152,
+          "like_count": 1705,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 1196
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-08T05:20:12.000Z",
+        "description": "number one girl",
+        "id": "1898242283780423681",
+        "is_identity_verified": false,
+        "location": "🚪88/288",
+        "most_recent_tweet_id": "2127654556746359231",
+        "name": "默默扣",
+        "pinned_tweet_id": "2105346742468370615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898242283780423681/1790519479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122750288306274304/Tg_M6lhI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488,
+          "following_count": 123,
+          "like_count": 3238,
+          "listed_count": 1,
+          "media_count": 70,
+          "tweet_count": 929
+        },
+        "url": "",
+        "username": "angelmomoko_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

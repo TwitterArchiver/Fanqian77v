@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2132414786499744172",
+    "created_at": "2026-12-14T09:57:58.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T10:57:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132414786499744172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2126705932168216576",
+          "start": 3,
+          "username": "AvaMarieJoq9ee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132414786499744172",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130449330590859406",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AvaMarieJoq9ee: 瑶瑶大王来噜‼️  坐标广东\n家里没钱让我上大学 所以高中毕业就出社会了 爸爸妈妈都不管我 自己一个人在外面流浪..\n下海就是因为想有个家 求老公们小小地助力窝会特别感谢 灰常真实的女推\n可验证！可验证！可验证！验证20\n不骗验证费 不骗…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1023,
+        "media_key": "3_2130449315143331840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDgXVEXsAAa91R.jpg",
+        "width": 774
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2130449314891624448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDgXUIW8AAG0kS.jpg",
+        "width": 861
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2132414786499744172",
+        "created_at": "2026-12-14T09:57:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T10:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132414786499744172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2126705932168216576",
+              "start": 3,
+              "username": "AvaMarieJoq9ee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132414786499744172",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130449330590859406",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AvaMarieJoq9ee: 瑶瑶大王来噜‼️  坐标广东\n家里没钱让我上大学 所以高中毕业就出社会了 爸爸妈妈都不管我 自己一个人在外面流浪..\n下海就是因为想有个家 求老公们小小地助力窝会特别感谢 灰常真实的女推\n可验证！可验证！可验证！验证20\n不骗验证费 不骗…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130449315143331840",
+            "3_2130449314891624448"
+          ]
+        },
+        "author_id": "2126705932168216576",
+        "conversation_id": "2130449330590859406",
+        "created_at": "2026-12-08T23:47:56.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T00:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130449330590859406"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f0PyiilkEK",
+              "end": 166,
+              "expanded_url": "https://x.com/AvaMarieJoq9ee/status/2130449330590859406/photo/1",
+              "media_key": "3_2130449315143331840",
+              "start": 143,
+              "url": "https://t.co/f0PyiilkEK"
+            },
+            {
+              "display_url": "pic.x.com/f0PyiilkEK",
+              "end": 166,
+              "expanded_url": "https://x.com/AvaMarieJoq9ee/status/2130449330590859406/photo/2",
+              "media_key": "3_2130449314891624448",
+              "start": 143,
+              "url": "https://t.co/f0PyiilkEK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130449330590859406",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130449315143331840"
+          },
+          {
+            "media_key": "3_2130449314891624448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 721,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "瑶瑶大王来噜‼️  坐标广东\n家里没钱让我上大学 所以高中毕业就出社会了 爸爸妈妈都不管我 自己一个人在外面流浪..\n下海就是因为想有个家 求老公们小小地助力窝会特别感谢 灰常真实的女推\n可验证！可验证！可验证！验证20\n不骗验证费 不骗钱跑路 很真诚 \n求可爱的女宝老婆萌互fo互转 https://t.co/f0PyiilkEK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132414786499744172",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 407,
+          "following_count": 156,
+          "like_count": 1740,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 1238
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T15:53:35.000Z",
+        "description": "",
+        "id": "2126705932168216576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132303303140856123",
+        "name": "芝士一只小猫_",
+        "pinned_tweet_id": "2130449330590859406",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126705932168216576/1796774266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130451752939835393/Ik_9U-ps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 3,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "AvaMarieJoq9ee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

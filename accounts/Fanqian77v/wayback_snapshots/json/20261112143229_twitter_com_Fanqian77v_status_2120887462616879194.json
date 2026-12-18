@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2120887462616879194",
+    "created_at": "2026-11-12T14:32:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:32:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120887462616879194"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1755425956263505920",
+          "start": 3,
+          "username": "Jennnnchill"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120887462616879194",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106027338471469158",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jennnnchill: 我在寻找心善门槛哥，我是个穷学生\n52互fo有微信开放朋友圈不聊天\n152聊天➕每天报备你是我重要的人🩷\n200纯绿定制视频，我爱你一辈子\n可鉴，骗人死全家👆⭕️⭕️👽⬇️⬇️\n女孩子可以直接私信找我互fo\n互转私信我爱你❤️👯‍♀️👯‍♀️💕…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106027328346451968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTocsmla8AA6yQl.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2120887462616879194",
+        "created_at": "2026-11-12T14:32:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:32:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120887462616879194"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1755425956263505920",
+              "start": 3,
+              "username": "Jennnnchill"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120887462616879194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106027338471469158",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jennnnchill: 我在寻找心善门槛哥，我是个穷学生\n52互fo有微信开放朋友圈不聊天\n152聊天➕每天报备你是我重要的人🩷\n200纯绿定制视频，我爱你一辈子\n可鉴，骗人死全家👆⭕️⭕️👽⬇️⬇️\n女孩子可以直接私信找我互fo\n互转私信我爱你❤️👯‍♀️👯‍♀️💕…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106027328346451968"
+          ]
+        },
+        "author_id": "1755425956263505920",
+        "conversation_id": "2106027338471469158",
+        "created_at": "2026-10-02T14:23:40.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T15:23:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106027338471469158"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jJpXwcj7FE",
+              "end": 147,
+              "expanded_url": "https://x.com/Jennnnchill/status/2106027338471469158/photo/1",
+              "media_key": "3_2106027328346451968",
+              "start": 124,
+              "url": "https://t.co/jJpXwcj7FE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106027338471469158",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106027328346451968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 10247,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "我在寻找心善门槛哥，我是个穷学生\n52互fo有微信开放朋友圈不聊天\n152聊天➕每天报备你是我重要的人🩷\n200纯绿定制视频，我爱你一辈子\n可鉴，骗人死全家👆⭕️⭕️👽⬇️⬇️\n女孩子可以直接私信找我互fo\n互转私信我爱你❤️👯‍♀️👯‍♀️💕💕 https://t.co/jJpXwcj7FE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120887462616879194",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 149,
+          "like_count": 1678,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1130
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-08T02:59:13.000Z",
+        "description": "#🚪52  152  200",
+        "id": "1755425956263505920",
+        "is_identity_verified": false,
+        "location": "Hongkong",
+        "most_recent_tweet_id": "2120886742022823940",
+        "name": "pwbppp",
+        "pinned_tweet_id": "2106027338471469158",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755425956263505920/1745586235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1891441380893081600/pqIt67E4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 300,
+          "like_count": 12930,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 596
+        },
+        "url": "",
+        "username": "Jennnnchill",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

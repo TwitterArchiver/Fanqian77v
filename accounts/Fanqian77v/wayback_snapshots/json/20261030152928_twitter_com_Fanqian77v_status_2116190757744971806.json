@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2116149954125377941",
+    "created_at": "2026-10-30T15:29:28.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T16:29:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116190757744971806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2114960621716578304",
+          "start": 0,
+          "username": "shizukuQoQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116190757744971806",
+    "in_reply_to_user_id": "2114960621716578304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116183672965771542",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shizukuQoQ 太帅了q大人"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2116183672965771542].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2116183672965771542",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2116183672965771542"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2116149954125377941",
+        "created_at": "2026-10-30T15:29:28.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:29:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116190757744971806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2114960621716578304",
+              "start": 0,
+              "username": "shizukuQoQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116190757744971806",
+        "in_reply_to_user_id": "2114960621716578304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116183672965771542",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shizukuQoQ 太帅了q大人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116190757744971806",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 143,
+          "like_count": 1656,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1165
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:02:31.000Z",
+        "description": "=雫      死了     原号@ski09z9\n因为号被乱七八糟的人私信所以锁了号\n女孩子来找我玩好不好🥺…男的来带着全家死亡证明",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 17,
+                "username": "ski09z9"
+              }
+            ]
+          }
+        },
+        "id": "2114960621716578304",
+        "is_identity_verified": false,
+        "location": "东城会",
+        "most_recent_tweet_id": "2115067767405859121",
+        "name": "绾",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114960621716578304/1793081831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114964337999896576/jROxlXQ4_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 101,
+          "like_count": 389,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 78
+        },
+        "url": "",
+        "username": "shizukuQoQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

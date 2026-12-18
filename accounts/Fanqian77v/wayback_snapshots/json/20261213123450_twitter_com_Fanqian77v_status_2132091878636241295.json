@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2132091878636241295",
+    "created_at": "2026-12-13T12:34:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T13:34:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132091878636241295"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2016936372888625153",
+          "start": 3,
+          "username": "lu7472125740464"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132091878636241295",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120326898634936538",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lu7472125740464: 梦想成为一只女仆w！在家服务daddy素偶滴梦各位家长快来助力up\n脸照入门后🉑发送甜妹长相 不好看不要钱平时可以一起打game🎮全程开麦\n每周都有福利更新掉落 以及娇喘音频.\n给我买玩具🟰给反馈手冲视频\n早入🚪早享受 保证不亏\n视频验…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2029,
+        "media_key": "3_2120326880288985088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzqEEtWUAAgNgh.jpg",
+        "width": 1262
+      },
+      {
+        "height": 798,
+        "media_key": "3_2120326880297431041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzqEEvXMAETYr0.jpg",
+        "width": 996
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2132091878636241295",
+        "created_at": "2026-12-13T12:34:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:34:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132091878636241295"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2016936372888625153",
+              "start": 3,
+              "username": "lu7472125740464"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132091878636241295",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120326898634936538",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lu7472125740464: 梦想成为一只女仆w！在家服务daddy素偶滴梦各位家长快来助力up\n脸照入门后🉑发送甜妹长相 不好看不要钱平时可以一起打game🎮全程开麦\n每周都有福利更新掉落 以及娇喘音频.\n给我买玩具🟰给反馈手冲视频\n早入🚪早享受 保证不亏\n视频验…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120326880288985088",
+            "3_2120326880297431041"
+          ]
+        },
+        "author_id": "2016936372888625153",
+        "conversation_id": "2120326898634936538",
+        "created_at": "2026-11-11T01:25:01.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:25:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120326898634936538"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e7PyQF8FyS",
+              "end": 157,
+              "expanded_url": "https://x.com/lu7472125740464/status/2120326898634936538/photo/1",
+              "media_key": "3_2120326880288985088",
+              "start": 134,
+              "url": "https://t.co/e7PyQF8FyS"
+            },
+            {
+              "display_url": "pic.x.com/e7PyQF8FyS",
+              "end": 157,
+              "expanded_url": "https://x.com/lu7472125740464/status/2120326898634936538/photo/2",
+              "media_key": "3_2120326880297431041",
+              "start": 134,
+              "url": "https://t.co/e7PyQF8FyS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120326898634936538",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120326880288985088"
+          },
+          {
+            "media_key": "3_2120326880297431041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 7209,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "梦想成为一只女仆w！在家服务daddy素偶滴梦各位家长快来助力up\n脸照入门后🉑发送甜妹长相 不好看不要钱平时可以一起打game🎮全程开麦\n每周都有福利更新掉落 以及娇喘音频.\n给我买玩具🟰给反馈手冲视频\n早入🚪早享受 保证不亏\n视频验证20🥕可打视频 随意指定要求 https://t.co/e7PyQF8FyS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132091878636241295",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 407,
+          "following_count": 156,
+          "like_count": 1736,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 1233
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-29T18:08:10.000Z",
+        "description": "",
+        "id": "2016936372888625153",
+        "is_identity_verified": false,
+        "location": "🚪99/199/299/520/999",
+        "most_recent_tweet_id": "2131824040113316263",
+        "name": "整只懒大王",
+        "pinned_tweet_id": "2120326898634936538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016936372888625153/1794891294",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122553995256373248/vFx4u7Ud_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 5,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 52
+        },
+        "url": "",
+        "username": "lu7472125740464",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

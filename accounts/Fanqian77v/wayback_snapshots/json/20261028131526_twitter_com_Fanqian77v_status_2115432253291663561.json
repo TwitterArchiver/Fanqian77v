@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2115432253291663561",
+    "created_at": "2026-10-28T13:15:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T14:15:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115432253291663561"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1437822144851890178",
+          "start": 3,
+          "username": "BirhanuSisay13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115432253291663561",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102961205392593314",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BirhanuSisay13: Hey主人泥嚎\n我叫小宅很高兴认识你ᨳ͛ ˶⁃ ᵕ ⁃˶ഒ  ໋₊˚\n我尊嘟很宅 很呆 就这样笨笨的粘着你\n门槛就只有三档 刚丸还不知道怎么写先试一下..\n如果没有人入门我就不玩推了TAT\n因为比较闲 分享欲也很强一天当中大部分时间都会用…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2102961179614191616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS84DQdXIAACo7O.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1201,
+        "media_key": "3_2102961179609968640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS84DQcWsAAIs5-.jpg",
+        "width": 1178
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2115432253291663561",
+        "created_at": "2026-10-28T13:15:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:15:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115432253291663561"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1437822144851890178",
+              "start": 3,
+              "username": "BirhanuSisay13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115432253291663561",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102961205392593314",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BirhanuSisay13: Hey主人泥嚎\n我叫小宅很高兴认识你ᨳ͛ ˶⁃ ᵕ ⁃˶ഒ  ໋₊˚\n我尊嘟很宅 很呆 就这样笨笨的粘着你\n门槛就只有三档 刚丸还不知道怎么写先试一下..\n如果没有人入门我就不玩推了TAT\n因为比较闲 分享欲也很强一天当中大部分时间都会用…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102961179614191616",
+            "3_2102961179609968640"
+          ]
+        },
+        "author_id": "1437822144851890178",
+        "conversation_id": "2102961205392593314",
+        "created_at": "2026-09-24T03:19:57.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T04:19:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102961205392593314"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2kjo7ajDyK",
+              "end": 174,
+              "expanded_url": "https://x.com/BirhanuSisay13/status/2102961205392593314/photo/1",
+              "media_key": "3_2102961179614191616",
+              "start": 151,
+              "url": "https://t.co/2kjo7ajDyK"
+            },
+            {
+              "display_url": "pic.x.com/2kjo7ajDyK",
+              "end": 174,
+              "expanded_url": "https://x.com/BirhanuSisay13/status/2102961205392593314/photo/1",
+              "media_key": "3_2102961179609968640",
+              "start": 151,
+              "url": "https://t.co/2kjo7ajDyK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102961205392593314",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102961179614191616"
+          },
+          {
+            "media_key": "3_2102961179609968640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3580,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "Hey主人泥嚎\n我叫小宅很高兴认识你ᨳ͛ ˶⁃ ᵕ ⁃˶ഒ  ໋₊˚\n我尊嘟很宅 很呆 就这样笨笨的粘着你\n门槛就只有三档 刚丸还不知道怎么写先试一下..\n如果没有人入门我就不玩推了TAT\n因为比较闲 分享欲也很强一天当中大部分时间都会用在你身上 会一直给你发信息 嫌我烦的慎重入门想要粘人精的选我🐾 https://t.co/2kjo7ajDyK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115432253291663561",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 325,
+          "following_count": 144,
+          "like_count": 1643,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1166
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-14T16:55:23.000Z",
+        "description": "懒得写简介了 反正也没人看 更是没有人会入我的门 毁灭吧",
+        "id": "1437822144851890178",
+        "is_identity_verified": false,
+        "location": "🚪288/520/1314",
+        "most_recent_tweet_id": "2115432255308915104",
+        "name": "宅幼喵",
+        "pinned_tweet_id": "2102961205392593314",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102960210864222208/C72FKAd1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 7,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "BirhanuSisay13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

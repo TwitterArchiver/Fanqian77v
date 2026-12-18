@@ -1,0 +1,585 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2105604247241048064",
+        "3_2105604247245213696",
+        "3_2105604247245193216",
+        "3_2105604247333277696"
+      ],
+      "media_source_tweet_id": [
+        "2105604283727241416",
+        "2105604283727241416",
+        "2105604283727241416",
+        "2105604283727241416"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2120112158956793974",
+    "created_at": "2026-11-10T11:11:43.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T12:11:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120112158956793974"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 79,
+          "start": 75,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 83,
+          "start": 80,
+          "tag": "四川"
+        },
+        {
+          "end": 87,
+          "start": 84,
+          "tag": "线下"
+        },
+        {
+          "end": 91,
+          "start": 88,
+          "tag": "非绿"
+        },
+        {
+          "end": 95,
+          "start": 92,
+          "tag": "半绿"
+        },
+        {
+          "end": 100,
+          "start": 96,
+          "tag": "爸爸活"
+        },
+        {
+          "end": 105,
+          "start": 101,
+          "tag": "妈妈活"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2084666443615084544",
+          "start": 3,
+          "username": "missU1319"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HfrSw6YpaX",
+          "end": 129,
+          "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+          "media_key": "13_2105604247241048064",
+          "start": 106,
+          "url": "https://t.co/HfrSw6YpaX"
+        },
+        {
+          "display_url": "pic.x.com/HfrSw6YpaX",
+          "end": 129,
+          "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+          "media_key": "3_2105604247245213696",
+          "start": 106,
+          "url": "https://t.co/HfrSw6YpaX"
+        },
+        {
+          "display_url": "pic.x.com/HfrSw6YpaX",
+          "end": 129,
+          "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+          "media_key": "3_2105604247245193216",
+          "start": 106,
+          "url": "https://t.co/HfrSw6YpaX"
+        },
+        {
+          "display_url": "pic.x.com/HfrSw6YpaX",
+          "end": 129,
+          "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+          "media_key": "3_2105604247333277696",
+          "start": 106,
+          "url": "https://t.co/HfrSw6YpaX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120112158956793974",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2105604247241048064"
+      },
+      {
+        "media_key": "3_2105604247245213696"
+      },
+      {
+        "media_key": "3_2105604247245193216"
+      },
+      {
+        "media_key": "3_2105604247333277696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105604283727241416",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @missU1319: =小骨 \n\n需要养小猫小狗 照顾家里人\n脾气很好 情绪价值很足\n患有双相 需要赚钱养病\n风格很多呀你喜欢的样子我都有\n\n#门槛妹 #四川 #线下 #非绿 #半绿 #爸爸活 #妈妈活 https://t.co/HfrSw6YpaX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12133,
+        "height": 1280,
+        "media_key": "13_2105604247241048064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2105604247241048064/img/1gGGSSuMcnN6bi8T.jpg",
+        "public_metrics": {
+          "view_count": 2205
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105604247241048064/vid/avc1/320x568/HLW-mCFXon4d_Dpz.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105604247241048064/vid/avc1/480x852/6dJpIxyQfsCrT7YR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105604247241048064/vid/avc1/720x1280/UkKCfwpqvAN8Yc3a.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105604247241048064/pl/bHiJmB8Qt2Y1JreB.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105604247245213696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTib6Cqa0AAEl38.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105604247245193216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTib6CqagAAkS5M.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105604247333277696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTib6C_akAAgQBn.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105604247241048064",
+            "3_2105604247245213696",
+            "3_2105604247245193216",
+            "3_2105604247333277696"
+          ],
+          "media_source_tweet_id": [
+            "2105604283727241416",
+            "2105604283727241416",
+            "2105604283727241416",
+            "2105604283727241416"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2120112158956793974",
+        "created_at": "2026-11-10T11:11:43.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:11:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120112158956793974"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 79,
+              "start": 75,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 83,
+              "start": 80,
+              "tag": "四川"
+            },
+            {
+              "end": 87,
+              "start": 84,
+              "tag": "线下"
+            },
+            {
+              "end": 91,
+              "start": 88,
+              "tag": "非绿"
+            },
+            {
+              "end": 95,
+              "start": 92,
+              "tag": "半绿"
+            },
+            {
+              "end": 100,
+              "start": 96,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 105,
+              "start": 101,
+              "tag": "妈妈活"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2084666443615084544",
+              "start": 3,
+              "username": "missU1319"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 129,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "13_2105604247241048064",
+              "start": 106,
+              "url": "https://t.co/HfrSw6YpaX"
+            },
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 129,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "3_2105604247245213696",
+              "start": 106,
+              "url": "https://t.co/HfrSw6YpaX"
+            },
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 129,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "3_2105604247245193216",
+              "start": 106,
+              "url": "https://t.co/HfrSw6YpaX"
+            },
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 129,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "3_2105604247333277696",
+              "start": 106,
+              "url": "https://t.co/HfrSw6YpaX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120112158956793974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2105604247241048064"
+          },
+          {
+            "media_key": "3_2105604247245213696"
+          },
+          {
+            "media_key": "3_2105604247245193216"
+          },
+          {
+            "media_key": "3_2105604247333277696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105604283727241416",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @missU1319: =小骨 \n\n需要养小猫小狗 照顾家里人\n脾气很好 情绪价值很足\n患有双相 需要赚钱养病\n风格很多呀你喜欢的样子我都有\n\n#门槛妹 #四川 #线下 #非绿 #半绿 #爸爸活 #妈妈活 https://t.co/HfrSw6YpaX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105604247241048064",
+            "3_2105604247245213696",
+            "3_2105604247245193216",
+            "3_2105604247333277696"
+          ]
+        },
+        "author_id": "2084666443615084544",
+        "conversation_id": "2105604283727241416",
+        "created_at": "2026-10-01T10:22:36.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T11:22:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105604283727241416"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 64,
+              "start": 60,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "四川"
+            },
+            {
+              "end": 72,
+              "start": 69,
+              "tag": "线下"
+            },
+            {
+              "end": 76,
+              "start": 73,
+              "tag": "非绿"
+            },
+            {
+              "end": 80,
+              "start": 77,
+              "tag": "半绿"
+            },
+            {
+              "end": 85,
+              "start": 81,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 90,
+              "start": 86,
+              "tag": "妈妈活"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 114,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "13_2105604247241048064",
+              "start": 91,
+              "url": "https://t.co/HfrSw6YpaX"
+            },
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 114,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "3_2105604247245213696",
+              "start": 91,
+              "url": "https://t.co/HfrSw6YpaX"
+            },
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 114,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "3_2105604247245193216",
+              "start": 91,
+              "url": "https://t.co/HfrSw6YpaX"
+            },
+            {
+              "display_url": "pic.x.com/HfrSw6YpaX",
+              "end": 114,
+              "expanded_url": "https://x.com/missU1319/status/2105604283727241416/video/1",
+              "media_key": "3_2105604247333277696",
+              "start": 91,
+              "url": "https://t.co/HfrSw6YpaX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105604283727241416",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2105604247241048064"
+          },
+          {
+            "media_key": "3_2105604247245213696"
+          },
+          {
+            "media_key": "3_2105604247245193216"
+          },
+          {
+            "media_key": "3_2105604247333277696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 9218,
+          "like_count": 50,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "=小骨 \n\n需要养小猫小狗 照顾家里人\n脾气很好 情绪价值很足\n患有双相 需要赚钱养病\n风格很多呀你喜欢的样子我都有\n\n#门槛妹 #四川 #线下 #非绿 #半绿 #爸爸活 #妈妈活 https://t.co/HfrSw6YpaX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120112158956793974",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 148,
+          "like_count": 1679,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1126
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-04T15:44:28.000Z",
+        "description": "非健全\nhttps://t.co/t6cdpaKLnd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/luvisdrug777",
+                "end": 27,
+                "expanded_url": "https://t.me/luvisdrug777",
+                "start": 4,
+                "url": "https://t.co/t6cdpaKLnd"
+              }
+            ]
+          }
+        },
+        "id": "2084666443615084544",
+        "is_identity_verified": false,
+        "location": "🚪88/288/520/1314",
+        "most_recent_tweet_id": "2120108325023215677",
+        "name": "Luvisdrug",
+        "pinned_tweet_id": "2105604283727241416",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084666443615084544/1785858381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089204286018461696/t7huAdpU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 317,
+          "following_count": 55,
+          "like_count": 217,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "missU1319",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

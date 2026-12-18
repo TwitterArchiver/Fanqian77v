@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129582142011412480"
+      ],
+      "media_source_tweet_id": [
+        "2129582157412835546"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2132779657066164654",
+    "created_at": "2026-12-15T10:07:50.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T11:07:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132779657066164654"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2128848361042374656",
+          "start": 3,
+          "username": "Uushiwoya"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r7PFoz3mnv",
+          "end": 121,
+          "expanded_url": "https://x.com/Uushiwoya/status/2129582157412835546/photo/1",
+          "media_key": "3_2129582142011412480",
+          "start": 98,
+          "url": "https://t.co/r7PFoz3mnv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132779657066164654",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129582142011412480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129582157412835546",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @Uushiwoya: 等待被拯救\n父母离婚没人疼 没人爱\n自己在外租房 患有精神就类疾病的小女孩\n💊/🚬/🍺重度依赖\n很乖情绪价值很足风格多变 我很喜欢聊天 惨惨的一个小女孩 希望被投喂 https://t.co/r7PFoz3mnv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129582142011412480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3LrNabEAAZQa_.jpg",
+        "width": 1154
+      },
+      {
+        "height": 1025,
+        "media_key": "3_2129582141969477632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3LrNQbMAAZ0bn.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129582142011412480"
+          ],
+          "media_source_tweet_id": [
+            "2129582157412835546"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2132779657066164654",
+        "created_at": "2026-12-15T10:07:50.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:07:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132779657066164654"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2128848361042374656",
+              "start": 3,
+              "username": "Uushiwoya"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r7PFoz3mnv",
+              "end": 121,
+              "expanded_url": "https://x.com/Uushiwoya/status/2129582157412835546/photo/1",
+              "media_key": "3_2129582142011412480",
+              "start": 98,
+              "url": "https://t.co/r7PFoz3mnv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132779657066164654",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129582142011412480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129582157412835546",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @Uushiwoya: 等待被拯救\n父母离婚没人疼 没人爱\n自己在外租房 患有精神就类疾病的小女孩\n💊/🚬/🍺重度依赖\n很乖情绪价值很足风格多变 我很喜欢聊天 惨惨的一个小女孩 希望被投喂 https://t.co/r7PFoz3mnv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129582142011412480",
+            "3_2129582141969477632"
+          ]
+        },
+        "author_id": "2128848361042374656",
+        "conversation_id": "2129582157412835546",
+        "created_at": "2026-12-06T14:22:06.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T15:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129582157412835546"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r7PFoz3mnv",
+              "end": 106,
+              "expanded_url": "https://x.com/Uushiwoya/status/2129582157412835546/photo/1",
+              "media_key": "3_2129582142011412480",
+              "start": 83,
+              "url": "https://t.co/r7PFoz3mnv"
+            },
+            {
+              "display_url": "pic.x.com/r7PFoz3mnv",
+              "end": 106,
+              "expanded_url": "https://x.com/Uushiwoya/status/2129582157412835546/photo/2",
+              "media_key": "3_2129582141969477632",
+              "start": 83,
+              "url": "https://t.co/r7PFoz3mnv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129582157412835546",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129582142011412480"
+          },
+          {
+            "media_key": "3_2129582141969477632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 11324,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "等待被拯救\n父母离婚没人疼 没人爱\n自己在外租房 患有精神就类疾病的小女孩\n💊/🚬/🍺重度依赖\n很乖情绪价值很足风格多变 我很喜欢聊天 惨惨的一个小女孩 希望被投喂 https://t.co/r7PFoz3mnv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132779657066164654",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 157,
+          "like_count": 1749,
+          "listed_count": 0,
+          "media_count": 180,
+          "tweet_count": 1255
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-04T13:47:35.000Z",
+        "description": "",
+        "id": "2128848361042374656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132777320641610102",
+        "name": "这个世界好痛苦",
+        "pinned_tweet_id": "2129582157412835546",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128848756192010240/4Rk4o4A7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 4,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 278
+        },
+        "url": "",
+        "username": "Uushiwoya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

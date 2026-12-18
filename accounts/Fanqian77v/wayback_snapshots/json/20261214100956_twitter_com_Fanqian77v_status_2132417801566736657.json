@@ -1,0 +1,900 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Fukuoka",
+          "id": "1009168505252352000",
+          "name": "Fukuoka"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Sapporo",
+          "id": "1009884650444021760",
+          "name": "Sapporo"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "General Fashion",
+          "id": "844604232737087488",
+          "name": "General Fashion"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Outerwear",
+          "id": "846722850627080192",
+          "name": "Outerwear"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Outerwear",
+          "id": "846722850627080192",
+          "name": "Outerwear"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Outerwear",
+          "id": "846722850627080192",
+          "name": "Outerwear"
+        }
+      }
+    ],
+    "conversation_id": "2132417801566736657",
+    "created_at": "2026-12-14T10:09:56.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T11:09:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132417801566736657"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/_reflem/status…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/_reflem/status/2132396983935762709",
+          "start": 8,
+          "url": "https://t.co/0i8Tdn9TsQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132417801566736657",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132396983935762709",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好帅我被种草了 https://t.co/0i8Tdn9TsQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2132396771058069504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLsbMAAfZVx.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771150368768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkMCbkAA3uh9.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771259432960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkMcbwAAIwm7.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771049639936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLqakAAGrTw.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771049721856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLqb0AA8h8a.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771045437440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLpacAAUoS8.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771108409344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkL4bUAAOMkA.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771091566592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkL0aUAAj-w7.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771062206465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLtaUAEAo2T.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771070623744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLvawAAmiia.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771041255424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLoaoAAFYdv.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771041263617",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLoawAERfBO.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771091562496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkL0aQAAVl25.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771049668608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLqbAAA9Vit.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771053903872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLrboAAvje3.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771062231040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLtasAATsF2.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771066441728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLua8AAC1ye.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771037110272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLnbYAAO4YP.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771116777472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkL6bAAAcPqD.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2132396771053858816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfLkLra8AA247g.jpg",
+        "width": 1638
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Fukuoka",
+              "id": "1009168505252352000",
+              "name": "Fukuoka"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Sapporo",
+              "id": "1009884650444021760",
+              "name": "Sapporo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "General Fashion",
+              "id": "844604232737087488",
+              "name": "General Fashion"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Outerwear",
+              "id": "846722850627080192",
+              "name": "Outerwear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Outerwear",
+              "id": "846722850627080192",
+              "name": "Outerwear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Outerwear",
+              "id": "846722850627080192",
+              "name": "Outerwear"
+            }
+          }
+        ],
+        "conversation_id": "2132417801566736657",
+        "created_at": "2026-12-14T10:09:56.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T11:09:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132417801566736657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_reflem/status…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/_reflem/status/2132396983935762709",
+              "start": 8,
+              "url": "https://t.co/0i8Tdn9TsQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132417801566736657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132396983935762709",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好帅我被种草了 https://t.co/0i8Tdn9TsQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132396771058069504",
+            "3_2132396771150368768",
+            "3_2132396771259432960",
+            "3_2132396771049639936",
+            "3_2132396771049721856",
+            "3_2132396771045437440",
+            "3_2132396771108409344",
+            "3_2132396771091566592",
+            "3_2132396771062206465",
+            "3_2132396771070623744",
+            "3_2132396771041255424",
+            "3_2132396771041263617",
+            "3_2132396771091562496",
+            "3_2132396771049668608",
+            "3_2132396771053903872",
+            "3_2132396771062231040",
+            "3_2132396771066441728",
+            "3_2132396771037110272",
+            "3_2132396771116777472",
+            "3_2132396771053858816"
+          ]
+        },
+        "author_id": "995700590289174529",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Fukuoka",
+              "id": "1009168505252352000",
+              "name": "Fukuoka"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Sapporo",
+              "id": "1009884650444021760",
+              "name": "Sapporo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "General Fashion",
+              "id": "844604232737087488",
+              "name": "General Fashion"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Outerwear",
+              "id": "846722850627080192",
+              "name": "Outerwear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Outerwear",
+              "id": "846722850627080192",
+              "name": "Outerwear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Outerwear",
+              "id": "846722850627080192",
+              "name": "Outerwear"
+            }
+          }
+        ],
+        "conversation_id": "2132396983935762709",
+        "created_at": "2026-12-14T08:47:13.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T09:47:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132396983935762709"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 102,
+              "start": 95,
+              "tag": "reflem"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/1",
+              "media_key": "3_2132396771058069504",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/2",
+              "media_key": "3_2132396771150368768",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/3",
+              "media_key": "3_2132396771259432960",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/4",
+              "media_key": "3_2132396771049639936",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/5",
+              "media_key": "3_2132396771049721856",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/6",
+              "media_key": "3_2132396771045437440",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/7",
+              "media_key": "3_2132396771108409344",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/8",
+              "media_key": "3_2132396771091566592",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/9",
+              "media_key": "3_2132396771062206465",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/10",
+              "media_key": "3_2132396771070623744",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/11",
+              "media_key": "3_2132396771041255424",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/12",
+              "media_key": "3_2132396771041263617",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/13",
+              "media_key": "3_2132396771091562496",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/14",
+              "media_key": "3_2132396771049668608",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/15",
+              "media_key": "3_2132396771053903872",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/16",
+              "media_key": "3_2132396771062231040",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/17",
+              "media_key": "3_2132396771066441728",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/18",
+              "media_key": "3_2132396771037110272",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/19",
+              "media_key": "3_2132396771116777472",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            },
+            {
+              "display_url": "pic.x.com/reues0LEYp",
+              "end": 126,
+              "expanded_url": "https://x.com/_REFLEM/status/2132396983935762709/photo/20",
+              "media_key": "3_2132396771053858816",
+              "start": 103,
+              "url": "https://t.co/reues0LEYp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132396983935762709",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132396771058069504"
+          },
+          {
+            "media_key": "3_2132396771150368768"
+          },
+          {
+            "media_key": "3_2132396771259432960"
+          },
+          {
+            "media_key": "3_2132396771049639936"
+          },
+          {
+            "media_key": "3_2132396771049721856"
+          },
+          {
+            "media_key": "3_2132396771045437440"
+          },
+          {
+            "media_key": "3_2132396771108409344"
+          },
+          {
+            "media_key": "3_2132396771091566592"
+          },
+          {
+            "media_key": "3_2132396771062206465"
+          },
+          {
+            "media_key": "3_2132396771070623744"
+          },
+          {
+            "media_key": "3_2132396771041255424"
+          },
+          {
+            "media_key": "3_2132396771041263617"
+          },
+          {
+            "media_key": "3_2132396771091562496"
+          },
+          {
+            "media_key": "3_2132396771049668608"
+          },
+          {
+            "media_key": "3_2132396771053903872"
+          },
+          {
+            "media_key": "3_2132396771062231040"
+          },
+          {
+            "media_key": "3_2132396771066441728"
+          },
+          {
+            "media_key": "3_2132396771037110272"
+          },
+          {
+            "media_key": "3_2132396771116777472"
+          },
+          {
+            "media_key": "3_2132396771053858816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2518,
+          "like_count": 56,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "👁‍🗨REFLEM(レフレム)\nNEW ARRIVAL\n\nショート丈ファーフードジャケット\n¥22,880\n\n12月17日（木）発売。\n※札幌、福岡は配送遅延の為遅れる場合が御座います。\n\n#reflem https://t.co/reues0LEYp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132417801566736657",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 407,
+          "following_count": 156,
+          "like_count": 1741,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 1241
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-13T16:21:34.000Z",
+        "description": "-More than dark- MADな世界観やオーバースペックディテール どこまでもリアルなデザインから叙情的なメッセージを発信し続ける ノージェンダーウェアブランド。",
+        "id": "995700590289174529",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132401227547980188",
+        "name": "REFLEM",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/995700590289174529/1529635830",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1009990947533348864/Smwp1Cia_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37288,
+          "following_count": 0,
+          "like_count": 6636,
+          "listed_count": 329,
+          "media_count": 3314,
+          "tweet_count": 4530
+        },
+        "url": "",
+        "username": "_REFLEM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

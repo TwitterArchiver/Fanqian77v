@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2119302641125834799",
+    "created_at": "2026-11-08T05:34:59.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T06:34:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119302641125834799"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nakg1lovely/st…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/nakg1lovely/status/2119112361147797701",
+          "start": 22,
+          "url": "https://t.co/XRhIjRt5gP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119302641125834799",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119112361147797701",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "最他妈烦少啰事特别多问一堆也不买，直接拉黑 https://t.co/XRhIjRt5gP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2119302641125834799",
+        "created_at": "2026-11-08T05:34:59.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:34:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119302641125834799"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nakg1lovely/st…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/nakg1lovely/status/2119112361147797701",
+              "start": 22,
+              "url": "https://t.co/XRhIjRt5gP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119302641125834799",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119112361147797701",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最他妈烦少啰事特别多问一堆也不买，直接拉黑 https://t.co/XRhIjRt5gP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013866507793793024",
+        "conversation_id": "2119112361147797701",
+        "created_at": "2026-11-07T16:58:52.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:58:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119112361147797701"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wcsngm/status/…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/wcsngm/status/2119040264857928172",
+              "start": 50,
+              "url": "https://t.co/SDyR95lbc8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119112361147797701",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1403,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119040264857928172",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我在闲鱼遇到特别烦人特别粘牙的全都是少萝，点开主页全是女儿服什么的，而且我也是卖lizlisa。。 https://t.co/SDyR95lbc8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119302641125834799",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 149,
+          "like_count": 1675,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 1200
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T06:50:06.000Z",
+        "description": "感谢喜欢感谢关注( ๑ ᴖ ᴈ ᴖ)ᴖ ᴑ ᴖ๑)\n闺蜜@KittyTwTDoll 防丢失@Bandge_Takumi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 28,
+                "username": "KittyTwTDoll"
+              },
+              {
+                "end": 59,
+                "start": 45,
+                "username": "Bandge_Takumi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nakg1lovely/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nakg1lovely/pub",
+                "start": 0,
+                "url": "https://t.co/jptFCvzOj3"
+              }
+            ]
+          }
+        },
+        "id": "2013866507793793024",
+        "is_identity_verified": false,
+        "location": "提问箱➡️",
+        "most_recent_tweet_id": "2119301510148604239",
+        "name": "弹珠口袋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013866507793793024/1788841621",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119103938909929472/6LR11dGi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2267,
+          "following_count": 70,
+          "like_count": 26,
+          "listed_count": 2,
+          "media_count": 369,
+          "tweet_count": 5322
+        },
+        "url": "https://t.co/jptFCvzOj3",
+        "username": "Nakg1Lovely",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

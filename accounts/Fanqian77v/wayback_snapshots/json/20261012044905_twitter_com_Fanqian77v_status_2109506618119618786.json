@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109505763878240256",
+        "3_2109505763874045953",
+        "13_2109505763890823168"
+      ],
+      "media_source_tweet_id": [
+        "2109505788318507499",
+        "2109505788318507499",
+        "2109505788318507499"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2109506618119618786",
+    "created_at": "2026-10-12T04:49:05.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T05:49:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109506618119618786"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1151215591652548608",
+          "start": 3,
+          "username": "Eduardo51023377"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ly9TwWBLFN",
+          "end": 126,
+          "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+          "media_key": "3_2109505763878240256",
+          "start": 103,
+          "url": "https://t.co/ly9TwWBLFN"
+        },
+        {
+          "display_url": "pic.x.com/ly9TwWBLFN",
+          "end": 126,
+          "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+          "media_key": "3_2109505763874045953",
+          "start": 103,
+          "url": "https://t.co/ly9TwWBLFN"
+        },
+        {
+          "display_url": "pic.x.com/ly9TwWBLFN",
+          "end": 126,
+          "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+          "media_key": "13_2109505763890823168",
+          "start": 103,
+          "url": "https://t.co/ly9TwWBLFN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109506618119618786",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109505763878240256"
+      },
+      {
+        "media_key": "3_2109505763874045953"
+      },
+      {
+        "media_key": "13_2109505763890823168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109505788318507499",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Eduardo51023377: 没啥好说的 你想知道的 和关于其他的都在图里  可以打视频验证露脸验证  验证费看图\n抖音一万多粉丝 怕被骗可以要我抖音号入门\n坐标和其他都在图里 私信只回复口令 https://t.co/ly9TwWBLFN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109505763878240256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZ4UMuaAAAag9x.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109505763874045953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZ4UMtaAAEyT3l.jpg",
+        "width": 943
+      },
+      {
+        "duration_ms": 8229,
+        "height": 960,
+        "media_key": "13_2109505763890823168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109505763890823168/img/rpxI1HqVTXuODoEe.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109505763890823168/vid/avc1/320x426/hpQXqzEtMgBnsuPn.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109505763890823168/vid/avc1/480x640/U7u5_OWlrxyebwNt.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109505763890823168/vid/avc1/720x960/Wbd7Fv6IluLwO3Du.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109505763890823168/pl/Dpk6xVbk3QQ7G5Ob.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109505763878240256",
+            "3_2109505763874045953",
+            "13_2109505763890823168"
+          ],
+          "media_source_tweet_id": [
+            "2109505788318507499",
+            "2109505788318507499",
+            "2109505788318507499"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2109506618119618786",
+        "created_at": "2026-10-12T04:49:05.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T05:49:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109506618119618786"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1151215591652548608",
+              "start": 3,
+              "username": "Eduardo51023377"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ly9TwWBLFN",
+              "end": 126,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+              "media_key": "3_2109505763878240256",
+              "start": 103,
+              "url": "https://t.co/ly9TwWBLFN"
+            },
+            {
+              "display_url": "pic.x.com/ly9TwWBLFN",
+              "end": 126,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+              "media_key": "3_2109505763874045953",
+              "start": 103,
+              "url": "https://t.co/ly9TwWBLFN"
+            },
+            {
+              "display_url": "pic.x.com/ly9TwWBLFN",
+              "end": 126,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+              "media_key": "13_2109505763890823168",
+              "start": 103,
+              "url": "https://t.co/ly9TwWBLFN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109506618119618786",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109505763878240256"
+          },
+          {
+            "media_key": "3_2109505763874045953"
+          },
+          {
+            "media_key": "13_2109505763890823168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109505788318507499",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Eduardo51023377: 没啥好说的 你想知道的 和关于其他的都在图里  可以打视频验证露脸验证  验证费看图\n抖音一万多粉丝 怕被骗可以要我抖音号入门\n坐标和其他都在图里 私信只回复口令 https://t.co/ly9TwWBLFN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109505763878240256",
+            "3_2109505763874045953",
+            "13_2109505763890823168"
+          ]
+        },
+        "author_id": "1151215591652548608",
+        "conversation_id": "2109505788318507499",
+        "created_at": "2026-10-12T04:45:47.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T05:45:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109505788318507499"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ly9TwWBLFN",
+              "end": 105,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+              "media_key": "3_2109505763878240256",
+              "start": 82,
+              "url": "https://t.co/ly9TwWBLFN"
+            },
+            {
+              "display_url": "pic.x.com/ly9TwWBLFN",
+              "end": 105,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+              "media_key": "3_2109505763874045953",
+              "start": 82,
+              "url": "https://t.co/ly9TwWBLFN"
+            },
+            {
+              "display_url": "pic.x.com/ly9TwWBLFN",
+              "end": 105,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109505788318507499/video/1",
+              "media_key": "13_2109505763890823168",
+              "start": 82,
+              "url": "https://t.co/ly9TwWBLFN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109505788318507499",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109505763878240256"
+          },
+          {
+            "media_key": "3_2109505763874045953"
+          },
+          {
+            "media_key": "13_2109505763890823168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "没啥好说的 你想知道的 和关于其他的都在图里  可以打视频验证露脸验证  验证费看图\n抖音一万多粉丝 怕被骗可以要我抖音号入门\n坐标和其他都在图里 私信只回复口令 https://t.co/ly9TwWBLFN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109506618119618786",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285,
+          "following_count": 137,
+          "like_count": 1540,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 988
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-16T19:42:40.000Z",
+        "description": "图包视频在这里https://t.co/Ic26fzUReK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+p_hcJBhNvL9kN…",
+                "end": 30,
+                "expanded_url": "https://t.me/+p_hcJBhNvL9kNzQx",
+                "start": 7,
+                "url": "https://t.co/Ic26fzUReK"
+              }
+            ]
+          }
+        },
+        "id": "1151215591652548608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109505914705416362",
+        "name": "牙疼",
+        "pinned_tweet_id": "2109505788318507499",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107745715078500352/cErJG54E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 1656,
+          "like_count": 13686,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 5951
+        },
+        "url": "",
+        "username": "Eduardo51023377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

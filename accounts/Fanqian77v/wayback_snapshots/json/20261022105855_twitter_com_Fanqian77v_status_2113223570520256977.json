@@ -1,0 +1,436 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112866287252918272",
+        "3_2112866287265447936",
+        "3_2112866287550611456",
+        "3_2112866287261278208"
+      ],
+      "media_source_tweet_id": [
+        "2112866299970044351",
+        "2112866299970044351",
+        "2112866299970044351",
+        "2112866299970044351"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2113223570520256977",
+    "created_at": "2026-10-22T10:58:55.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T11:58:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113223570520256977"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2112828567033692161",
+          "start": 3,
+          "username": "bonesoii"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WU4463VeMl",
+          "end": 106,
+          "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+          "media_key": "3_2112866287252918272",
+          "start": 83,
+          "url": "https://t.co/WU4463VeMl"
+        },
+        {
+          "display_url": "pic.x.com/WU4463VeMl",
+          "end": 106,
+          "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+          "media_key": "3_2112866287265447936",
+          "start": 83,
+          "url": "https://t.co/WU4463VeMl"
+        },
+        {
+          "display_url": "pic.x.com/WU4463VeMl",
+          "end": 106,
+          "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+          "media_key": "3_2112866287550611456",
+          "start": 83,
+          "url": "https://t.co/WU4463VeMl"
+        },
+        {
+          "display_url": "pic.x.com/WU4463VeMl",
+          "end": 106,
+          "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+          "media_key": "3_2112866287261278208",
+          "start": 83,
+          "url": "https://t.co/WU4463VeMl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113223570520256977",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112866287252918272"
+      },
+      {
+        "media_key": "3_2112866287265447936"
+      },
+      {
+        "media_key": "3_2112866287550611456"
+      },
+      {
+        "media_key": "3_2112866287261278208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112866299970044351",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bonesoii: 哈喽我叫里里在外租房家里没人给我钱没钱买药许愿一个门哥🚪88/188/288/588 可验证  验证完发坐标 欢迎妹子们找我互fo互转呀 https://t.co/WU4463VeMl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1165,
+        "media_key": "3_2112866287252918272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJosZ2b0AATDW2.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2112866287265447936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJosZ5bAAA13Lk.jpg",
+        "width": 2048
+      },
+      {
+        "height": 563,
+        "media_key": "3_2112866287550611456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJosa9aQAANCgx.jpg",
+        "width": 1029
+      },
+      {
+        "height": 1820,
+        "media_key": "3_2112866287261278208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJosZ4bYAAz2am.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112866287252918272",
+            "3_2112866287265447936",
+            "3_2112866287550611456",
+            "3_2112866287261278208"
+          ],
+          "media_source_tweet_id": [
+            "2112866299970044351",
+            "2112866299970044351",
+            "2112866299970044351",
+            "2112866299970044351"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2113223570520256977",
+        "created_at": "2026-10-22T10:58:55.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:58:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113223570520256977"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2112828567033692161",
+              "start": 3,
+              "username": "bonesoii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 106,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287252918272",
+              "start": 83,
+              "url": "https://t.co/WU4463VeMl"
+            },
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 106,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287265447936",
+              "start": 83,
+              "url": "https://t.co/WU4463VeMl"
+            },
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 106,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287550611456",
+              "start": 83,
+              "url": "https://t.co/WU4463VeMl"
+            },
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 106,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287261278208",
+              "start": 83,
+              "url": "https://t.co/WU4463VeMl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113223570520256977",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112866287252918272"
+          },
+          {
+            "media_key": "3_2112866287265447936"
+          },
+          {
+            "media_key": "3_2112866287550611456"
+          },
+          {
+            "media_key": "3_2112866287261278208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112866299970044351",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bonesoii: 哈喽我叫里里在外租房家里没人给我钱没钱买药许愿一个门哥🚪88/188/288/588 可验证  验证完发坐标 欢迎妹子们找我互fo互转呀 https://t.co/WU4463VeMl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112866287252918272",
+            "3_2112866287265447936",
+            "3_2112866287550611456",
+            "3_2112866287261278208"
+          ]
+        },
+        "author_id": "2112828567033692161",
+        "conversation_id": "2112866299970044351",
+        "created_at": "2026-10-21T11:19:15.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:19:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112866299970044351"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 92,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287252918272",
+              "start": 69,
+              "url": "https://t.co/WU4463VeMl"
+            },
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 92,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287265447936",
+              "start": 69,
+              "url": "https://t.co/WU4463VeMl"
+            },
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 92,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287550611456",
+              "start": 69,
+              "url": "https://t.co/WU4463VeMl"
+            },
+            {
+              "display_url": "pic.x.com/WU4463VeMl",
+              "end": 92,
+              "expanded_url": "https://x.com/bonesoii/status/2112866299970044351/photo/1",
+              "media_key": "3_2112866287261278208",
+              "start": 69,
+              "url": "https://t.co/WU4463VeMl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112866299970044351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112866287252918272"
+          },
+          {
+            "media_key": "3_2112866287265447936"
+          },
+          {
+            "media_key": "3_2112866287550611456"
+          },
+          {
+            "media_key": "3_2112866287261278208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 763,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "哈喽我叫里里在外租房家里没人给我钱没钱买药许愿一个门哥🚪88/188/288/588 可验证  验证完发坐标 欢迎妹子们找我互fo互转呀 https://t.co/WU4463VeMl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转，一个问题十块\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5L7R"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113223570520256977",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 138,
+          "like_count": 1599,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1094
+        },
+        "url": "https://t.co/qEw2Yt5L7R",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T08:51:47.000Z",
+        "description": "我叫里里｜我割我o｜双相｜🚪88/188/288/588求溺爱",
+        "id": "2112828567033692161",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113212322965782892",
+        "name": "BroKenlili",
+        "pinned_tweet_id": "2112866299970044351",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112828567033692161/1792573045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112914585099599872/17KF4MCA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 5,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "bonesoii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

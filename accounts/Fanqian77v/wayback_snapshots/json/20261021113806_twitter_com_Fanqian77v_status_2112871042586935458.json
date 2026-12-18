@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2112871042586935458",
+    "created_at": "2026-10-21T11:38:06.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T12:38:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112871042586935458"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/engine61308931…",
+          "end": 90,
+          "expanded_url": "https://twitter.com/engine613089311/status/2112558760015052802",
+          "start": 67,
+          "url": "https://t.co/o2YBIzLS3c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112871042586935458",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112558760015052802",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们的 ATM 奴都哪来的啊，我好羡慕啊，发个账单就有人给报销了，没事还上贡求着收钱，你们都在哪找的？能不能告诉我？我也想躺着有钱花 https://t.co/o2YBIzLS3c"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2112871042586935458",
+        "created_at": "2026-10-21T11:38:06.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:38:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112871042586935458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/engine61308931…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/engine613089311/status/2112558760015052802",
+              "start": 67,
+              "url": "https://t.co/o2YBIzLS3c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112871042586935458",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112558760015052802",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们的 ATM 奴都哪来的啊，我好羡慕啊，发个账单就有人给报销了，没事还上贡求着收钱，你们都在哪找的？能不能告诉我？我也想躺着有钱花 https://t.co/o2YBIzLS3c"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990166110067662848",
+        "conversation_id": "2112558760015052802",
+        "created_at": "2026-10-20T14:57:12.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T15:57:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112558760015052802"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/liujiayi1111/s…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/liujiayi1111/status/2112552041222680920",
+              "start": 67,
+              "url": "https://t.co/r0G4IS26Fo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112558760015052802",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 27025,
+          "like_count": 128,
+          "quote_count": 26,
+          "reply_count": 13,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112552041222680920",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们的 ATM 奴都哪来的啊，我好羡慕啊，发个账单就有人给报销了，没事还上贡求着收钱，你们都在哪找的？能不能告诉我？我也想躺着有钱花 https://t.co/r0G4IS26Fo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转，一个问题十块\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5L7R"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112871042586935458",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 139,
+          "like_count": 1596,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 1090
+        },
+        "url": "https://t.co/qEw2Yt5L7R",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-16T21:12:42.000Z",
+        "description": "07摩羯intj，switch（应该？\n瓦农陪dd，青年音可试音\n匿名问题，勋美康粉\n男，不见证不打拳，专心经营自己的唐氏生活中...这里算是我的牢骚日记本，偶尔更新点鬼脑发动的黄色废料，浩all党\n\n努力上神话中\n活到30就去💩",
+        "id": "1990166110067662848",
+        "is_identity_verified": false,
+        "location": "长春",
+        "most_recent_tweet_id": "2112836553277882437",
+        "name": "马嘉蛋玩跳棋",
+        "pinned_tweet_id": "2107470240317849795",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990166110067662848/1774200001",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011991340222201856/_IxOo9AT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 523,
+          "like_count": 37157,
+          "listed_count": 0,
+          "media_count": 737,
+          "tweet_count": 6533
+        },
+        "url": "",
+        "username": "engine613089311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

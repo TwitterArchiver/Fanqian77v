@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2094994469296996457",
+    "created_at": "2026-11-18T10:01:01.000Z",
+    "display_text_range": [
+      23,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:01:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122993470319309301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1817209555694014464",
+          "start": 0,
+          "username": "PaiPai28514"
+        },
+        {
+          "end": 22,
+          "id": "1780886139131621376",
+          "start": 13,
+          "username": "NyA_0081"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122993470319309301",
+    "in_reply_to_user_id": "1817209555694014464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122894987033800989",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PaiPai28514 @NyA_0081 谢谢宝宝🥺🥺🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2094994469296996457",
+        "created_at": "2026-11-18T10:01:01.000Z",
+        "display_text_range": [
+          23,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122993470319309301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1817209555694014464",
+              "start": 0,
+              "username": "PaiPai28514"
+            },
+            {
+              "end": 22,
+              "id": "1780886139131621376",
+              "start": 13,
+              "username": "NyA_0081"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122993470319309301",
+        "in_reply_to_user_id": "1817209555694014464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122894987033800989",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PaiPai28514 @NyA_0081 谢谢宝宝🥺🥺🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1817209555694014464",
+        "conversation_id": "2094994469296996457",
+        "created_at": "2026-11-18T03:29:41.000Z",
+        "display_text_range": [
+          22,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:29:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122894987033800989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1773143737423847424",
+              "start": 0,
+              "username": "Fanqian77v"
+            },
+            {
+              "end": 21,
+              "id": "1780886139131621376",
+              "start": 12,
+              "username": "NyA_0081"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122894987033800989",
+        "in_reply_to_user_id": "1773143737423847424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094994469296996457",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fanqian77v @NyA_0081 小情侣999！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122993470319309301",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 371,
+          "following_count": 143,
+          "like_count": 1680,
+          "listed_count": 0,
+          "media_count": 164,
+          "tweet_count": 1144
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-27T14:45:11.000Z",
+        "description": "这里是派派呀，不线下，纯绿哦，我很可爱～请给我打钱～💕，🚪不退 OK绷@s05684366",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 35,
+                "username": "s05684366"
+              }
+            ]
+          }
+        },
+        "id": "1817209555694014464",
+        "is_identity_verified": false,
+        "location": "π之帝国",
+        "most_recent_tweet_id": "2122894987033800989",
+        "name": "ππ",
+        "pinned_tweet_id": "2121347642802446692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817209555694014464/1734708643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121349683813781504/ExQFxVTM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 88,
+          "like_count": 599,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 699
+        },
+        "url": "",
+        "username": "PaiPai28514",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-18T09:09:39.000Z",
+        "description": "",
+        "id": "1780886139131621376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120445307951747177",
+        "name": "銀花",
+        "pinned_tweet_id": "2082468910117670952",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119180547943694336/E-PfG8VO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 63,
+          "like_count": 359,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "NyA_0081",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2118762164567814377",
+    "created_at": "2026-11-06T17:47:19.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:47:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118762164567814377"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whinny_officia…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/whinny_official/status/2118510296319041581",
+          "start": 14,
+          "url": "https://t.co/84slLEs2TY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118762164567814377",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118510296319041581",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好可爱 我想买这个wwww https://t.co/84slLEs2TY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2118510291332034560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWZ14rfa8AAAP_T.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2118510291390730240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWZ14rtakAAnQdH.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2118762164567814377",
+        "created_at": "2026-11-06T17:47:19.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:47:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118762164567814377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whinny_officia…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/whinny_official/status/2118510296319041581",
+              "start": 14,
+              "url": "https://t.co/84slLEs2TY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118762164567814377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118510296319041581",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好可爱 我想买这个wwww https://t.co/84slLEs2TY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118510291332034560",
+            "3_2118510291390730240"
+          ]
+        },
+        "author_id": "1566612696468189184",
+        "conversation_id": "2118510296319041581",
+        "created_at": "2026-11-06T01:06:29.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:06:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118510296319041581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "人気のメンズ・レディース アイテムを取り扱うファッション通販サイト。WEGO、 WEGO VINTAGE、WEGO OUTLETS、PUNYUS、Figments、EXIEEE、Romansual、WCなどの商品ラインナップを取り扱い！ 毎日更新のコーデやスタイリング情報も充実。最短翌日お届け、5のつく日はポイント10％還元。",
+              "display_url": "wego.jp/collections/wh…",
+              "end": 80,
+              "expanded_url": "https://wego.jp/collections/whinny-new-item-whinny-new-item",
+              "images": [
+                {
+                  "height": 628,
+                  "url": "https://pbs.twimg.com/news_img/2116491188144619520/7dHM73wM?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116491188144619520/7dHM73wM?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 57,
+              "status": 200,
+              "title": "【Whinny】♥NEW ITEM ♥",
+              "unwound_url": "https://wego.jp/collections/whinny-new-item-whinny-new-item",
+              "url": "https://t.co/YGfYfYZ6HZ"
+            },
+            {
+              "display_url": "pic.x.com/rHUBgWzP3t",
+              "end": 104,
+              "expanded_url": "https://x.com/Whinny_official/status/2118510296319041581/photo/1",
+              "media_key": "3_2118510291332034560",
+              "start": 81,
+              "url": "https://t.co/rHUBgWzP3t"
+            },
+            {
+              "display_url": "pic.x.com/rHUBgWzP3t",
+              "end": 104,
+              "expanded_url": "https://x.com/Whinny_official/status/2118510296319041581/photo/1",
+              "media_key": "3_2118510291390730240",
+              "start": 81,
+              "url": "https://t.co/rHUBgWzP3t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118510296319041581",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118510291332034560"
+          },
+          {
+            "media_key": "3_2118510291390730240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 9955,
+          "like_count": 164,
+          "quote_count": 5,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "\\.·˚₊‧꒰ა 𝑶𝒖𝒕𝒆𝒓 𝑪𝒐𝒍𝒍𝒆𝒄𝒕𝒊𝒐𝒏 𝟐𝟎𝟐𝟔.໒꒱‧₊˚/\n\nオンライン発売開始しました❤︎\n🛒 https://t.co/YGfYfYZ6HZ https://t.co/rHUBgWzP3t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118762164567814377",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 148,
+          "like_count": 1671,
+          "listed_count": 0,
+          "media_count": 181,
+          "tweet_count": 1192
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-05T02:23:48.000Z",
+        "description": "Whinny公式Xᐠ( ᐛ )ᐟ 𝗽𝗿𝗼𝗱𝘂𝗰𝗲𝗿 @momo053112",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 26,
+                "username": "momo053112"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wego.jp/pages/whinny?u…",
+                "end": 23,
+                "expanded_url": "https://wego.jp/pages/whinny?utm_source=sns&utm_medium=x&utm_term=profile&utm_campaign=whinny_top",
+                "start": 0,
+                "url": "https://t.co/M3ztfz4HHi"
+              }
+            ]
+          }
+        },
+        "id": "1566612696468189184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118635404165525669",
+        "name": "Whinny",
+        "pinned_tweet_id": "2118182021088657868",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566612696468189184/1788512186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1567707896556945410/RRW1J-h-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43899,
+          "following_count": 118,
+          "like_count": 2151,
+          "listed_count": 125,
+          "media_count": 1050,
+          "tweet_count": 1951
+        },
+        "url": "https://t.co/M3ztfz4HHi",
+        "username": "Whinny_official",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104214739849183233",
+        "3_2104214739857661952"
+      ],
+      "media_source_tweet_id": [
+        "2104214757196923220",
+        "2104214757196923220"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2105669710872531059",
+    "created_at": "2026-10-01T14:42:35.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T15:42:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105669710872531059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2103047950180167680",
+          "start": 3,
+          "username": "ztnb888"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HsnVlAz5Jj",
+          "end": 135,
+          "expanded_url": "https://x.com/ztnb888/status/2104214757196923220/photo/1",
+          "media_key": "3_2104214739849183233",
+          "start": 112,
+          "url": "https://t.co/HsnVlAz5Jj"
+        },
+        {
+          "display_url": "pic.x.com/HsnVlAz5Jj",
+          "end": 135,
+          "expanded_url": "https://x.com/ztnb888/status/2104214757196923220/photo/1",
+          "media_key": "3_2104214739857661952",
+          "start": 112,
+          "url": "https://t.co/HsnVlAz5Jj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105669710872531059",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2104214739849183233"
+      },
+      {
+        "media_key": "3_2104214739857661952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104214757196923220",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ztnb888: 置顶🔝\n大家好我是纸条已成年❤️\nD杯🉑飞全国因为父母身体原因导致家里没有收入 我只能自己靠门槛养活自己 \n求宝宝们入门呀～入门都会真心对待的 互fo互转找我不是皮下男！\n可验证验证20 坐标10 https://t.co/HsnVlAz5Jj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2104214739849183233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOsKEPaAAEhtfH.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2104214739857661952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOsKERbYAAmbwK.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104214739849183233",
+            "3_2104214739857661952"
+          ],
+          "media_source_tweet_id": [
+            "2104214757196923220",
+            "2104214757196923220"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2105669710872531059",
+        "created_at": "2026-10-01T14:42:35.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T15:42:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105669710872531059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2103047950180167680",
+              "start": 3,
+              "username": "ztnb888"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HsnVlAz5Jj",
+              "end": 135,
+              "expanded_url": "https://x.com/ztnb888/status/2104214757196923220/photo/1",
+              "media_key": "3_2104214739849183233",
+              "start": 112,
+              "url": "https://t.co/HsnVlAz5Jj"
+            },
+            {
+              "display_url": "pic.x.com/HsnVlAz5Jj",
+              "end": 135,
+              "expanded_url": "https://x.com/ztnb888/status/2104214757196923220/photo/1",
+              "media_key": "3_2104214739857661952",
+              "start": 112,
+              "url": "https://t.co/HsnVlAz5Jj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105669710872531059",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104214739849183233"
+          },
+          {
+            "media_key": "3_2104214739857661952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104214757196923220",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ztnb888: 置顶🔝\n大家好我是纸条已成年❤️\nD杯🉑飞全国因为父母身体原因导致家里没有收入 我只能自己靠门槛养活自己 \n求宝宝们入门呀～入门都会真心对待的 互fo互转找我不是皮下男！\n可验证验证20 坐标10 https://t.co/HsnVlAz5Jj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104214739849183233",
+            "3_2104214739857661952"
+          ]
+        },
+        "author_id": "2103047950180167680",
+        "conversation_id": "2104214757196923220",
+        "created_at": "2026-09-27T14:21:07.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T15:21:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104214757196923220"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HsnVlAz5Jj",
+              "end": 122,
+              "expanded_url": "https://x.com/ztnb888/status/2104214757196923220/photo/1",
+              "media_key": "3_2104214739849183233",
+              "start": 99,
+              "url": "https://t.co/HsnVlAz5Jj"
+            },
+            {
+              "display_url": "pic.x.com/HsnVlAz5Jj",
+              "end": 122,
+              "expanded_url": "https://x.com/ztnb888/status/2104214757196923220/photo/1",
+              "media_key": "3_2104214739857661952",
+              "start": 99,
+              "url": "https://t.co/HsnVlAz5Jj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104214757196923220",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104214739849183233"
+          },
+          {
+            "media_key": "3_2104214739857661952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 340,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "置顶🔝\n大家好我是纸条已成年❤️\nD杯🉑飞全国因为父母身体原因导致家里没有收入 我只能自己靠门槛养活自己 \n求宝宝们入门呀～入门都会真心对待的 互fo互转找我不是皮下男！\n可验证验证20 坐标10 https://t.co/HsnVlAz5Jj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88纯绿➕pyq\n只o不g 互关dd，会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105669710872531059",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 129,
+          "like_count": 1469,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 884
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T09:05:34.000Z",
+        "description": "不是骗子可验证 验证20 视频/举牌\n有露脸 大号被封",
+        "id": "2103047950180167680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105633609612918862",
+        "name": "眼泪拌饭",
+        "pinned_tweet_id": "2104214757196923220",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103047950180167680/1790240813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103048633038094336/XpYv70so_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 13,
+          "like_count": 0,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "ztnb888",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

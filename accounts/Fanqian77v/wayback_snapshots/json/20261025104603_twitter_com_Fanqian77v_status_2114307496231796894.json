@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2114294811373322622",
+    "created_at": "2026-10-25T10:46:03.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T11:46:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114307496231796894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1960185973465067520",
+          "start": 0,
+          "username": "pxy2tl0iu84268"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114307496231796894",
+    "in_reply_to_user_id": "1960185973465067520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114294811373322622",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pxy2tl0iu84268 想吃…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1086,
+        "media_key": "3_2114294804020629504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVd77BgakAA05Vh.jpg",
+        "width": 1448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2114294811373322622",
+        "created_at": "2026-10-25T10:46:03.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:46:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114307496231796894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1960185973465067520",
+              "start": 0,
+              "username": "pxy2tl0iu84268"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114307496231796894",
+        "in_reply_to_user_id": "1960185973465067520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114294811373322622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pxy2tl0iu84268 想吃…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114294804020629504"
+          ]
+        },
+        "author_id": "1960185973465067520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2114294811373322622",
+        "created_at": "2026-10-25T09:55:39.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T10:55:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114294811373322622"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NkLQ1vDfrZ",
+              "end": 26,
+              "expanded_url": "https://x.com/pxy2tl0iu84268/status/2114294811373322622/photo/1",
+              "media_key": "3_2114294804020629504",
+              "start": 3,
+              "url": "https://t.co/NkLQ1vDfrZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114294811373322622",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2114294804020629504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🥰🥰 https://t.co/NkLQ1vDfrZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5L7R"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114307496231796894",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 139,
+          "like_count": 1621,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1137
+        },
+        "url": "https://t.co/qEw2Yt5L7R",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-26T03:42:14.000Z",
+        "description": "可以叫我小夜/Nami，什么都发（看心情\n焦虑/双向/重加工/次抛脸  原来的号挂了，这是我的碎碎念空间～\n主动互动是因为喜欢你，欢迎互fo，同类尤其是女孩子我都会回，我很温良\n匿名纸条：https://t.co/E2vsCsPaPe 请找我玩",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nighttide/pix",
+                "end": 117,
+                "expanded_url": "https://ngl.link/nighttide/pix",
+                "start": 94,
+                "url": "https://t.co/E2vsCsPaPe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nighttide/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nighttide/pix",
+                "start": 0,
+                "url": "https://t.co/E2vsCsPaPe"
+              }
+            ]
+          }
+        },
+        "id": "1960185973465067520",
+        "is_identity_verified": false,
+        "location": "1.8KM",
+        "most_recent_tweet_id": "2114294811373322622",
+        "name": "NighttideOo",
+        "pinned_tweet_id": "2104125220173062551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1960185973465067520/1765907508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107505003879600128/gU7FDPEA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 66,
+          "like_count": 919,
+          "listed_count": 1,
+          "media_count": 56,
+          "tweet_count": 481
+        },
+        "url": "https://t.co/E2vsCsPaPe",
+        "username": "pxy2tl0iu84268",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

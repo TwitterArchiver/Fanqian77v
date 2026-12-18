@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2109529584639324457",
+    "created_at": "2026-10-12T06:20:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T07:20:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109529584639324457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1151215591652548608",
+          "start": 3,
+          "username": "Eduardo51023377"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109529584639324457",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109518736386592913",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Eduardo51023377: 新置顶\n我是牙疼 最后一个账号\n最近被限流好严重  马斯克别针对我了 \n我接任何 坐标江浙沪和北京\n关于门槛和其他在图二  抖音万粉 怕被骗可以付费验证 打视频和露脸视频 也可以要我抖音号入门  欢迎妹子互转互fo https://t.…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109518694774964224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUaEE4EbgAAPZdF.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109518694208733184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUaEE19bgAA5aga.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2109529584639324457",
+        "created_at": "2026-10-12T06:20:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:20:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109529584639324457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1151215591652548608",
+              "start": 3,
+              "username": "Eduardo51023377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109529584639324457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109518736386592913",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Eduardo51023377: 新置顶\n我是牙疼 最后一个账号\n最近被限流好严重  马斯克别针对我了 \n我接任何 坐标江浙沪和北京\n关于门槛和其他在图二  抖音万粉 怕被骗可以付费验证 打视频和露脸视频 也可以要我抖音号入门  欢迎妹子互转互fo https://t.…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109518694774964224",
+            "3_2109518694208733184"
+          ]
+        },
+        "author_id": "1151215591652548608",
+        "conversation_id": "2109518736386592913",
+        "created_at": "2026-10-12T05:37:14.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T06:37:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109518736386592913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YuDZiQRCog",
+              "end": 131,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109518736386592913/photo/1",
+              "media_key": "3_2109518694774964224",
+              "start": 108,
+              "url": "https://t.co/YuDZiQRCog"
+            },
+            {
+              "display_url": "pic.x.com/YuDZiQRCog",
+              "end": 131,
+              "expanded_url": "https://x.com/Eduardo51023377/status/2109518736386592913/photo/1",
+              "media_key": "3_2109518694208733184",
+              "start": 108,
+              "url": "https://t.co/YuDZiQRCog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109518736386592913",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109518694774964224"
+          },
+          {
+            "media_key": "3_2109518694208733184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "新置顶\n我是牙疼 最后一个账号\n最近被限流好严重  马斯克别针对我了 \n我接任何 坐标江浙沪和北京\n关于门槛和其他在图二  抖音万粉 怕被骗可以付费验证 打视频和露脸视频 也可以要我抖音号入门  欢迎妹子互转互fo https://t.co/YuDZiQRCog"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109529584639324457",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 286,
+          "following_count": 137,
+          "like_count": 1540,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 988
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-16T19:42:40.000Z",
+        "description": "图包视频在这里https://t.co/Ic26fzUReK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+p_hcJBhNvL9kN…",
+                "end": 30,
+                "expanded_url": "https://t.me/+p_hcJBhNvL9kNzQx",
+                "start": 7,
+                "url": "https://t.co/Ic26fzUReK"
+              }
+            ]
+          }
+        },
+        "id": "1151215591652548608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109518736386592913",
+        "name": "牙疼",
+        "pinned_tweet_id": "2109518736386592913",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107745715078500352/cErJG54E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 1657,
+          "like_count": 13687,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 5949
+        },
+        "url": "",
+        "username": "Eduardo51023377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

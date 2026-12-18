@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117349520967417856",
+        "3_2117349520946401280",
+        "3_2117349521030266881",
+        "3_2117349520996749312"
+      ],
+      "media_source_tweet_id": [
+        "2117349534833811649",
+        "2117349534833811649",
+        "2117349534833811649",
+        "2117349534833811649"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120578784491635062",
+    "created_at": "2026-11-11T18:05:55.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:05:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120578784491635062"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 52,
+          "start": 49,
+          "tag": "上海"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2114501988667076608",
+          "start": 3,
+          "username": "pathetictoodie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fPWUW9NM03",
+          "end": 138,
+          "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+          "media_key": "3_2117349520967417856",
+          "start": 115,
+          "url": "https://t.co/fPWUW9NM03"
+        },
+        {
+          "display_url": "pic.x.com/fPWUW9NM03",
+          "end": 138,
+          "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+          "media_key": "3_2117349520946401280",
+          "start": 115,
+          "url": "https://t.co/fPWUW9NM03"
+        },
+        {
+          "display_url": "pic.x.com/fPWUW9NM03",
+          "end": 138,
+          "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+          "media_key": "3_2117349521030266881",
+          "start": 115,
+          "url": "https://t.co/fPWUW9NM03"
+        },
+        {
+          "display_url": "pic.x.com/fPWUW9NM03",
+          "end": 138,
+          "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+          "media_key": "3_2117349520996749312",
+          "start": 115,
+          "url": "https://t.co/fPWUW9NM03"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120578784491635062",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117349520967417856"
+      },
+      {
+        "media_key": "3_2117349520946401280"
+      },
+      {
+        "media_key": "3_2117349521030266881"
+      },
+      {
+        "media_key": "3_2117349520996749312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117349534833811649",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pathetictoodie: 我是小浅呀 08年172/102\n常驻江浙沪 先坐标上海 #上海 \n很缺钱接各种业务什么都接 🟨嗯你懂的qwq\n欢迎互转互fo呀宝宝们\n不敢说太多会被msk欺负呜呜呜🥺有意向请私我了解吧～ https://t.co/fPWUW9NM03"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1290,
+        "media_key": "3_2117349520967417856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJWK86bQAAejOE.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1879,
+        "media_key": "3_2117349520946401280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJWK81akAADoOl.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2117349521030266881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJWK9JaQAEDPRM.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2117349520996749312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJWK9Ba0AA76yJ.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117349520967417856",
+            "3_2117349520946401280",
+            "3_2117349521030266881",
+            "3_2117349520996749312"
+          ],
+          "media_source_tweet_id": [
+            "2117349534833811649",
+            "2117349534833811649",
+            "2117349534833811649",
+            "2117349534833811649"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120578784491635062",
+        "created_at": "2026-11-11T18:05:55.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:05:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120578784491635062"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "上海"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2114501988667076608",
+              "start": 3,
+              "username": "pathetictoodie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 138,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349520967417856",
+              "start": 115,
+              "url": "https://t.co/fPWUW9NM03"
+            },
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 138,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349520946401280",
+              "start": 115,
+              "url": "https://t.co/fPWUW9NM03"
+            },
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 138,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349521030266881",
+              "start": 115,
+              "url": "https://t.co/fPWUW9NM03"
+            },
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 138,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349520996749312",
+              "start": 115,
+              "url": "https://t.co/fPWUW9NM03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120578784491635062",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117349520967417856"
+          },
+          {
+            "media_key": "3_2117349520946401280"
+          },
+          {
+            "media_key": "3_2117349521030266881"
+          },
+          {
+            "media_key": "3_2117349520996749312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117349534833811649",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pathetictoodie: 我是小浅呀 08年172/102\n常驻江浙沪 先坐标上海 #上海 \n很缺钱接各种业务什么都接 🟨嗯你懂的qwq\n欢迎互转互fo呀宝宝们\n不敢说太多会被msk欺负呜呜呜🥺有意向请私我了解吧～ https://t.co/fPWUW9NM03"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117349520967417856",
+            "3_2117349520946401280",
+            "3_2117349521030266881",
+            "3_2117349520996749312"
+          ]
+        },
+        "author_id": "2114501988667076608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117349534833811649",
+        "created_at": "2026-11-02T20:14:02.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T21:14:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117349534833811649"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "上海"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 118,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349520967417856",
+              "start": 95,
+              "url": "https://t.co/fPWUW9NM03"
+            },
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 118,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349520946401280",
+              "start": 95,
+              "url": "https://t.co/fPWUW9NM03"
+            },
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 118,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349521030266881",
+              "start": 95,
+              "url": "https://t.co/fPWUW9NM03"
+            },
+            {
+              "display_url": "pic.x.com/fPWUW9NM03",
+              "end": 118,
+              "expanded_url": "https://x.com/pathetictoodie/status/2117349534833811649/photo/1",
+              "media_key": "3_2117349520996749312",
+              "start": 95,
+              "url": "https://t.co/fPWUW9NM03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117349534833811649",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117349520967417856"
+          },
+          {
+            "media_key": "3_2117349520946401280"
+          },
+          {
+            "media_key": "3_2117349521030266881"
+          },
+          {
+            "media_key": "3_2117349520996749312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 5951,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "我是小浅呀 08年172/102\n常驻江浙沪 先坐标上海 #上海 \n很缺钱接各种业务什么都接 🟨嗯你懂的qwq\n欢迎互转互fo呀宝宝们\n不敢说太多会被msk欺负呜呜呜🥺有意向请私我了解吧～ https://t.co/fPWUW9NM03"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120578784491635062",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 359,
+          "following_count": 149,
+          "like_count": 1679,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1127
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T23:44:26.000Z",
+        "description": "这里是小浅喔 08年172/102\n现坐标上海 全国🉑✈️\n接纯绿非绿业务\n欢迎互转互fo呀\n我很可爱请宠我吧🥺",
+        "id": "2114501988667076608",
+        "is_identity_verified": false,
+        "location": "江浙沪",
+        "most_recent_tweet_id": "2120545062115492296",
+        "name": "pathetic",
+        "pinned_tweet_id": "2117349534833811649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114501988667076608/1792972061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114503872609992704/Xib3NbIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 248,
+          "following_count": 30,
+          "like_count": 198,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 75
+        },
+        "url": "",
+        "username": "pathetictoodie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

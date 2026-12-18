@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125768956518825984"
+      ],
+      "media_source_tweet_id": [
+        "2125768968631992666"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132666781600997560",
+    "created_at": "2026-12-15T02:39:18.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T03:39:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132666781600997560"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2121740808294690816",
+          "start": 3,
+          "username": "Dwe11onthePasTu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G1VxctRkBR",
+          "end": 134,
+          "expanded_url": "https://x.com/Dwe11onthePasTu/status/2125768968631992666/photo/1",
+          "media_key": "3_2125768956518825984",
+          "start": 111,
+          "url": "https://t.co/G1VxctRkBR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132666781600997560",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125768956518825984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125768968631992666",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dwe11onthePasTu: =郁郁 08 169 54kg b-cup \n📍广东 全国🉑✈️ \n🉑视频验证 20r发口令\n想接一些线下爸爸活 指路p2业务\n我想要很多很多钱和很多很多爱\n欢迎大家互转互fo呀 https://t.co/G1VxctRkBR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125768956518825984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYA_mmfbgAACItH.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2002,
+        "media_key": "3_2125768956770504704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYA_mnbb0AALO1z.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125768956523008000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYA_mmgbUAA2Yxd.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125768956518825984"
+          ],
+          "media_source_tweet_id": [
+            "2125768968631992666"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132666781600997560",
+        "created_at": "2026-12-15T02:39:18.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T03:39:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132666781600997560"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2121740808294690816",
+              "start": 3,
+              "username": "Dwe11onthePasTu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G1VxctRkBR",
+              "end": 134,
+              "expanded_url": "https://x.com/Dwe11onthePasTu/status/2125768968631992666/photo/1",
+              "media_key": "3_2125768956518825984",
+              "start": 111,
+              "url": "https://t.co/G1VxctRkBR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132666781600997560",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125768956518825984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125768968631992666",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dwe11onthePasTu: =郁郁 08 169 54kg b-cup \n📍广东 全国🉑✈️ \n🉑视频验证 20r发口令\n想接一些线下爸爸活 指路p2业务\n我想要很多很多钱和很多很多爱\n欢迎大家互转互fo呀 https://t.co/G1VxctRkBR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125768956518825984",
+            "3_2125768956770504704",
+            "3_2125768956523008000"
+          ]
+        },
+        "author_id": "2121740808294690816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125768968631992666",
+        "created_at": "2026-11-26T01:49:51.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T02:49:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125768968631992666"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G1VxctRkBR",
+              "end": 113,
+              "expanded_url": "https://x.com/Dwe11onthePasTu/status/2125768968631992666/photo/1",
+              "media_key": "3_2125768956518825984",
+              "start": 90,
+              "url": "https://t.co/G1VxctRkBR"
+            },
+            {
+              "display_url": "pic.x.com/G1VxctRkBR",
+              "end": 113,
+              "expanded_url": "https://x.com/Dwe11onthePasTu/status/2125768968631992666/photo/2",
+              "media_key": "3_2125768956770504704",
+              "start": 90,
+              "url": "https://t.co/G1VxctRkBR"
+            },
+            {
+              "display_url": "pic.x.com/G1VxctRkBR",
+              "end": 113,
+              "expanded_url": "https://x.com/Dwe11onthePasTu/status/2125768968631992666/photo/3",
+              "media_key": "3_2125768956523008000",
+              "start": 90,
+              "url": "https://t.co/G1VxctRkBR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125768968631992666",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125768956518825984"
+          },
+          {
+            "media_key": "3_2125768956770504704"
+          },
+          {
+            "media_key": "3_2125768956523008000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 37080,
+          "like_count": 120,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "=郁郁 08 169 54kg b-cup \n📍广东 全国🉑✈️ \n🉑视频验证 20r发口令\n想接一些线下爸爸活 指路p2业务\n我想要很多很多钱和很多很多爱\n欢迎大家互转互fo呀 https://t.co/G1VxctRkBR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互of互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132666781600997560",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 156,
+          "like_count": 1744,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1248
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-14T23:07:16.000Z",
+        "description": "这里郁郁\n跪求八位神秘数字。\n私信有点回不过来了呜呜🥹怕炸号…可以联系我tg呀↓\n防炸小号：https://t.co/GKStWGfDfz",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/if1wereu1hatem…",
+                "end": 69,
+                "expanded_url": "https://x.com/if1wereu1hateme?s=11",
+                "start": 46,
+                "url": "https://t.co/GKStWGfDfz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/notomorrowsad_7",
+                "end": 23,
+                "expanded_url": "https://t.me/notomorrowsad_7",
+                "start": 0,
+                "url": "https://t.co/qkDSJymhZm"
+              }
+            ]
+          }
+        },
+        "id": "2121740808294690816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132502934282002507",
+        "name": "Rue",
+        "pinned_tweet_id": "2125768968631992666",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121740808294690816/1796910356",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121742002194911233/gxynkmgH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1053,
+          "following_count": 36,
+          "like_count": 666,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/qkDSJymhZm",
+        "username": "Dwe11onthePasTu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

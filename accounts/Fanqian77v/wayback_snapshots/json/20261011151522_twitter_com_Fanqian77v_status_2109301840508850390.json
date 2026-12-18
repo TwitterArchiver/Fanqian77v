@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109301818001924096",
+        "3_2109301818022924288",
+        "3_2109301817989271552",
+        "3_2109301819327299584"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2109301840508850390",
+    "created_at": "2026-10-11T15:15:22.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:15:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109301840508850390"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/H33SRkCUHq",
+          "end": 60,
+          "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+          "media_key": "3_2109301818001924096",
+          "start": 37,
+          "url": "https://t.co/H33SRkCUHq"
+        },
+        {
+          "display_url": "pic.x.com/H33SRkCUHq",
+          "end": 60,
+          "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+          "media_key": "3_2109301818022924288",
+          "start": 37,
+          "url": "https://t.co/H33SRkCUHq"
+        },
+        {
+          "display_url": "pic.x.com/H33SRkCUHq",
+          "end": 60,
+          "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+          "media_key": "3_2109301817989271552",
+          "start": 37,
+          "url": "https://t.co/H33SRkCUHq"
+        },
+        {
+          "display_url": "pic.x.com/H33SRkCUHq",
+          "end": 60,
+          "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+          "media_key": "3_2109301819327299584",
+          "start": 37,
+          "url": "https://t.co/H33SRkCUHq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109301840508850390",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109301818001924096"
+      },
+      {
+        "media_key": "3_2109301818022924288"
+      },
+      {
+        "media_key": "3_2109301817989271552"
+      },
+      {
+        "media_key": "3_2109301819327299584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哦哦我想要这三件好可爱，我这几天在拼命画稿不知道能不能攒出来这三件的钱😿 https://t.co/H33SRkCUHq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109301818001924096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW-0_IXIAAk3Lg.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109301818022924288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW-0_NXkAAzAwe.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109301817989271552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW-0_FWEAAdH9y.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109301819327299584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW-1EEWwAA_sr-.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109301818001924096",
+            "3_2109301818022924288",
+            "3_2109301817989271552",
+            "3_2109301819327299584"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2109301840508850390",
+        "created_at": "2026-10-11T15:15:22.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:15:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109301840508850390"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H33SRkCUHq",
+              "end": 60,
+              "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+              "media_key": "3_2109301818001924096",
+              "start": 37,
+              "url": "https://t.co/H33SRkCUHq"
+            },
+            {
+              "display_url": "pic.x.com/H33SRkCUHq",
+              "end": 60,
+              "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+              "media_key": "3_2109301818022924288",
+              "start": 37,
+              "url": "https://t.co/H33SRkCUHq"
+            },
+            {
+              "display_url": "pic.x.com/H33SRkCUHq",
+              "end": 60,
+              "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+              "media_key": "3_2109301817989271552",
+              "start": 37,
+              "url": "https://t.co/H33SRkCUHq"
+            },
+            {
+              "display_url": "pic.x.com/H33SRkCUHq",
+              "end": 60,
+              "expanded_url": "https://x.com/Fanqian77v/status/2109301840508850390/photo/1",
+              "media_key": "3_2109301819327299584",
+              "start": 37,
+              "url": "https://t.co/H33SRkCUHq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109301840508850390",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109301818001924096"
+          },
+          {
+            "media_key": "3_2109301818022924288"
+          },
+          {
+            "media_key": "3_2109301817989271552"
+          },
+          {
+            "media_key": "3_2109301819327299584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哦哦我想要这三件好可爱，我这几天在拼命画稿不知道能不能攒出来这三件的钱😿 https://t.co/H33SRkCUHq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕贴身原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109301840508850390",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 136,
+          "like_count": 1538,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 982
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

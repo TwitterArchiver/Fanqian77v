@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2111767503953436747",
+    "created_at": "2026-10-18T10:33:02.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111767503953436747"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kry_official_/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/kry_official_/status/2111753727346663794",
+          "start": 5,
+          "url": "https://t.co/tmMbOjTruT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111767503953436747",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111753727346663794",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "太可爱了 https://t.co/tmMbOjTruT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3544,
+        "media_key": "3_2111753687123341312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU50yjYbsAARGfX.jpg",
+        "width": 2835
+      },
+      {
+        "height": 3544,
+        "media_key": "3_2111753687123320832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU50yjYbYAAA1F4.jpg",
+        "width": 2835
+      },
+      {
+        "height": 3544,
+        "media_key": "3_2111753687182045185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU50yjmbcAENc6W.jpg",
+        "width": 2835
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2111767503953436747",
+        "created_at": "2026-10-18T10:33:02.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111767503953436747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kry_official_/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/kry_official_/status/2111753727346663794",
+              "start": 5,
+              "url": "https://t.co/tmMbOjTruT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111767503953436747",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111753727346663794",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "太可爱了 https://t.co/tmMbOjTruT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111753687123341312",
+            "3_2111753687123320832",
+            "3_2111753687182045185"
+          ]
+        },
+        "author_id": "2353567248",
+        "conversation_id": "2111753727346663794",
+        "created_at": "2026-10-18T09:38:17.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111753727346663794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gimy8Pu3hJ",
+              "end": 157,
+              "expanded_url": "https://x.com/KRY_official_/status/2111753727346663794/photo/1",
+              "media_key": "3_2111753687123341312",
+              "start": 134,
+              "url": "https://t.co/Gimy8Pu3hJ"
+            },
+            {
+              "display_url": "pic.x.com/Gimy8Pu3hJ",
+              "end": 157,
+              "expanded_url": "https://x.com/KRY_official_/status/2111753727346663794/photo/1",
+              "media_key": "3_2111753687123320832",
+              "start": 134,
+              "url": "https://t.co/Gimy8Pu3hJ"
+            },
+            {
+              "display_url": "pic.x.com/Gimy8Pu3hJ",
+              "end": 157,
+              "expanded_url": "https://x.com/KRY_official_/status/2111753727346663794/photo/1",
+              "media_key": "3_2111753687182045185",
+              "start": 134,
+              "url": "https://t.co/Gimy8Pu3hJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111753727346663794",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111753687123341312"
+          },
+          {
+            "media_key": "3_2111753687123320832"
+          },
+          {
+            "media_key": "3_2111753687182045185"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "えす×KRY\nbelt frill skirt\n甘さを重ねて、強さを魅せる。\n\nボリューム感のあるフリルプリーツに、レースを重ねたミニスカート。\nフロントのレースアップと飾りハトメベルトで甘さにハードな表情を。\n\n裾からのぞくパンツは、あえて魅せるためのディテール。\nフリルの甘さとホットパンツのような大胆さを一度に楽しめるデザインです。\n\nハイウエストで腰位置を高く見せ、メリハリのあるシルエットに。\n背面はゴム仕様でフリーサイズ。\n\n価格：¥10,000＋税\n\n【受注期間】\n2026年10月17日 21:00～10月23日 23:00\n\n【お届け予定】\n2026年12月末～2027年1月上旬頃より順次発送予定。\n\n【仕様変更】\n※レースアップリボンは少し短く修正します。\n※サイドの合皮ベルトは少し長く修正します。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 834,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "えす×KRY\nbelt frill skirt\n甘さを重ねて、強さを魅せる。\n\nボリューム感のあるフリルプリーツに、レースを重ねたミニスカート。\nフロントのレースアップと飾りハトメベルトで甘さにハードな表情を。\n\n裾からのぞくパンツは、あえて魅せるためのディテール。 https://t.co/Gimy8Pu3hJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111767503953436747",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301,
+          "following_count": 140,
+          "like_count": 1572,
+          "listed_count": 0,
+          "media_count": 159,
+          "tweet_count": 1059
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-02-20T17:40:32.000Z",
+        "description": "《instagram》https://t.co/IwirIV9DQx ††††††††††††《原宿竹下通り店》 https://t.co/ghhIvV2tpS††††††††††††《TikTok》https://t.co/eWpnFHrnbZ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Instagram.com/kry231",
+                "end": 34,
+                "expanded_url": "http://Instagram.com/kry231",
+                "start": 11,
+                "url": "https://t.co/IwirIV9DQx"
+              },
+              {
+                "display_url": "x.com/kry_harajuku",
+                "end": 80,
+                "expanded_url": "https://x.com/kry_harajuku",
+                "start": 57,
+                "url": "https://t.co/ghhIvV2tpS"
+              },
+              {
+                "display_url": "tiktok.com/@kryclothing",
+                "end": 123,
+                "expanded_url": "https://www.tiktok.com/@kryclothing",
+                "start": 100,
+                "url": "https://t.co/eWpnFHrnbZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kry.tokyo",
+                "end": 23,
+                "expanded_url": "http://www.kry.tokyo/",
+                "start": 0,
+                "url": "https://t.co/tizARXfMq6"
+              }
+            ]
+          }
+        },
+        "id": "2353567248",
+        "is_identity_verified": false,
+        "location": "TOKYO",
+        "most_recent_tweet_id": "2111756315555172619",
+        "name": "KRYclothing",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2353567248/1612239907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1507544673732096004/fcwNKSVc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71219,
+          "following_count": 19937,
+          "like_count": 108989,
+          "listed_count": 546,
+          "media_count": 35908,
+          "tweet_count": 109087
+        },
+        "url": "https://t.co/tizARXfMq6",
+        "username": "KRY_official_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

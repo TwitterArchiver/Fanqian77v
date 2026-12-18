@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110005485701398528",
+        "3_2110005485713887233",
+        "3_2110005485709791233",
+        "3_2110005486041051136"
+      ],
+      "media_source_tweet_id": [
+        "2110005784675537030",
+        "2110005784675537030",
+        "2110005784675537030",
+        "2110005784675537030"
+      ]
+    },
+    "author_id": "1773143737423847424",
+    "conversation_id": "2115043768315584922",
+    "created_at": "2026-10-27T11:31:44.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:31:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115043768315584922"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2109497858852577280",
+          "start": 3,
+          "username": "1qxp2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SrwHdLRR0C",
+          "end": 130,
+          "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+          "media_key": "3_2110005485701398528",
+          "start": 107,
+          "url": "https://t.co/SrwHdLRR0C"
+        },
+        {
+          "display_url": "pic.x.com/SrwHdLRR0C",
+          "end": 130,
+          "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+          "media_key": "3_2110005485713887233",
+          "start": 107,
+          "url": "https://t.co/SrwHdLRR0C"
+        },
+        {
+          "display_url": "pic.x.com/SrwHdLRR0C",
+          "end": 130,
+          "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+          "media_key": "3_2110005485709791233",
+          "start": 107,
+          "url": "https://t.co/SrwHdLRR0C"
+        },
+        {
+          "display_url": "pic.x.com/SrwHdLRR0C",
+          "end": 130,
+          "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+          "media_key": "3_2110005486041051136",
+          "start": 107,
+          "url": "https://t.co/SrwHdLRR0C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115043768315584922",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110005485701398528"
+      },
+      {
+        "media_key": "3_2110005485713887233"
+      },
+      {
+        "media_key": "3_2110005485709791233"
+      },
+      {
+        "media_key": "3_2110005486041051136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110005784675537030",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1qxp2: 宝宝们好 我叫涵涵 最近基金亏损严重 只能来推用门槛补仓 放心过门情绪价值给足 因为没有上班就在家里 一天除了盯会大盘就是睡觉吃饭 空出来的时间很多 私信都会看 欢迎大神交流A股 会考虑线下 https://t.co/SrwHdLRR0C"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1476,
+        "media_key": "3_2110005485701398528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUg-z1lbgAAH6hd.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2110005485713887233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUg-z1oaEAEErYi.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1542,
+        "media_key": "3_2110005485709791233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUg-z1nbkAE5HiF.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1541,
+        "media_key": "3_2110005486041051136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUg-z22aMAAoiQE.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110005485701398528",
+            "3_2110005485713887233",
+            "3_2110005485709791233",
+            "3_2110005486041051136"
+          ],
+          "media_source_tweet_id": [
+            "2110005784675537030",
+            "2110005784675537030",
+            "2110005784675537030",
+            "2110005784675537030"
+          ]
+        },
+        "author_id": "1773143737423847424",
+        "conversation_id": "2115043768315584922",
+        "created_at": "2026-10-27T11:31:44.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115043768315584922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2109497858852577280",
+              "start": 3,
+              "username": "1qxp2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 130,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005485701398528",
+              "start": 107,
+              "url": "https://t.co/SrwHdLRR0C"
+            },
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 130,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005485713887233",
+              "start": 107,
+              "url": "https://t.co/SrwHdLRR0C"
+            },
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 130,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005485709791233",
+              "start": 107,
+              "url": "https://t.co/SrwHdLRR0C"
+            },
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 130,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005486041051136",
+              "start": 107,
+              "url": "https://t.co/SrwHdLRR0C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115043768315584922",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110005485701398528"
+          },
+          {
+            "media_key": "3_2110005485713887233"
+          },
+          {
+            "media_key": "3_2110005485709791233"
+          },
+          {
+            "media_key": "3_2110005486041051136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110005784675537030",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1qxp2: 宝宝们好 我叫涵涵 最近基金亏损严重 只能来推用门槛补仓 放心过门情绪价值给足 因为没有上班就在家里 一天除了盯会大盘就是睡觉吃饭 空出来的时间很多 私信都会看 欢迎大神交流A股 会考虑线下 https://t.co/SrwHdLRR0C"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110005485701398528",
+            "3_2110005485713887233",
+            "3_2110005485709791233",
+            "3_2110005486041051136"
+          ]
+        },
+        "author_id": "2109497858852577280",
+        "conversation_id": "2110005784675537030",
+        "created_at": "2026-10-13T13:52:35.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:52:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110005784675537030"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 119,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005485701398528",
+              "start": 96,
+              "url": "https://t.co/SrwHdLRR0C"
+            },
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 119,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005485713887233",
+              "start": 96,
+              "url": "https://t.co/SrwHdLRR0C"
+            },
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 119,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005485709791233",
+              "start": 96,
+              "url": "https://t.co/SrwHdLRR0C"
+            },
+            {
+              "display_url": "pic.x.com/SrwHdLRR0C",
+              "end": 119,
+              "expanded_url": "https://x.com/1qxp2/status/2110005784675537030/photo/1",
+              "media_key": "3_2110005486041051136",
+              "start": 96,
+              "url": "https://t.co/SrwHdLRR0C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110005784675537030",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110005485701398528"
+          },
+          {
+            "media_key": "3_2110005485713887233"
+          },
+          {
+            "media_key": "3_2110005485709791233"
+          },
+          {
+            "media_key": "3_2110005486041051136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 6279,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝们好 我叫涵涵 最近基金亏损严重 只能来推用门槛补仓 放心过门情绪价值给足 因为没有上班就在家里 一天除了盯会大盘就是睡觉吃饭 空出来的时间很多 私信都会看 欢迎大神交流A股 会考虑线下 https://t.co/SrwHdLRR0C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n私信只回口令和互fo互转\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5L7R"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115043768315584922",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 143,
+          "like_count": 1632,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 1152
+        },
+        "url": "https://t.co/qEw2Yt5L7R",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T04:15:29.000Z",
+        "description": "我是涵涵\n二月入坑基金\n门槛都用来加仓\n私信都会回",
+        "id": "2109497858852577280",
+        "is_identity_verified": false,
+        "location": "🚪88",
+        "most_recent_tweet_id": "2114991500149026825",
+        "name": "门槛全用来补仓",
+        "pinned_tweet_id": "2110005784675537030",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109497858852577280/1791898958",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110003012307685376/SLWnduLC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 85
+        },
+        "url": "",
+        "username": "1qxp2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

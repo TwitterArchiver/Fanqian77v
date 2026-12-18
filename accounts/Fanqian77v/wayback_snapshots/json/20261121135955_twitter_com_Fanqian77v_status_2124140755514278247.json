@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1773143737423847424",
+    "conversation_id": "2124140755514278247",
+    "created_at": "2026-11-21T13:59:55.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:59:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124140755514278247"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 137,
+          "start": 133,
+          "tag": "门槛妹"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "286597890",
+          "start": 3,
+          "username": "robertosalomone"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124140755514278247",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124131429504397625",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @robertosalomone: 你是我是里\n165/44kg  关于🚪请看图\n验证有偿 打视频or录视频只纯绿验证 \n抖音1.1w粉  可以来找我抖音找我\n本人性格粘人爱吃醋占有欲强专一\n本人强项 会打游戏 会聊天 喜欢猫猫狗狗\n喜欢我可以来投喂QwQ\n\n#门槛妹 #…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124131350588567552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpuNZAaMAAsrFo.jpg",
+        "width": 1537
+      },
+      {
+        "duration_ms": 13561,
+        "height": 720,
+        "media_key": "13_2124131350575980544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124131350575980544/img/wrWhR8-xUq9SWGnK.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124131350575980544/vid/avc1/320x320/hivQKrX1IRxQUO25.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124131350575980544/vid/avc1/540x540/X2RyK2HeSGKB1gBC.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124131350575980544/vid/avc1/720x720/2q3uMb_ccjOcd-fu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124131350575980544/pl/8PvP_Am_9SwRnOZm.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1889,
+        "media_key": "3_2124131417588449280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpuRSmbQAApcrR.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773143737423847424",
+        "conversation_id": "2124140755514278247",
+        "created_at": "2026-11-21T13:59:55.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:59:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124140755514278247"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 137,
+              "start": 133,
+              "tag": "门槛妹"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "286597890",
+              "start": 3,
+              "username": "robertosalomone"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124140755514278247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124131429504397625",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @robertosalomone: 你是我是里\n165/44kg  关于🚪请看图\n验证有偿 打视频or录视频只纯绿验证 \n抖音1.1w粉  可以来找我抖音找我\n本人性格粘人爱吃醋占有欲强专一\n本人强项 会打游戏 会聊天 喜欢猫猫狗狗\n喜欢我可以来投喂QwQ\n\n#门槛妹 #…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124131350588567552",
+            "13_2124131350575980544",
+            "3_2124131417588449280"
+          ]
+        },
+        "author_id": "286597890",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124131429504397625",
+        "created_at": "2026-11-21T13:22:51.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:22:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124131429504397625"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 116,
+              "start": 112,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 121,
+              "start": 117,
+              "tag": "萝莉控"
+            },
+            {
+              "end": 125,
+              "start": 122,
+              "tag": "少女"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/danehj5ide",
+              "end": 149,
+              "expanded_url": "https://x.com/robertosalomone/status/2124131429504397625/video/1",
+              "media_key": "3_2124131350588567552",
+              "start": 126,
+              "url": "https://t.co/danehj5ide"
+            },
+            {
+              "display_url": "pic.x.com/danehj5ide",
+              "end": 149,
+              "expanded_url": "https://x.com/robertosalomone/status/2124131429504397625/video/2",
+              "media_key": "13_2124131350575980544",
+              "start": 126,
+              "url": "https://t.co/danehj5ide"
+            },
+            {
+              "display_url": "pic.x.com/danehj5ide",
+              "end": 149,
+              "expanded_url": "https://x.com/robertosalomone/status/2124131429504397625/photo/3",
+              "media_key": "3_2124131417588449280",
+              "start": 126,
+              "url": "https://t.co/danehj5ide"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124131429504397625",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124131350588567552"
+          },
+          {
+            "media_key": "13_2124131350575980544"
+          },
+          {
+            "media_key": "3_2124131417588449280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "你是我是里\n165/44kg  关于🚪请看图\n验证有偿 打视频or录视频只纯绿验证 \n抖音1.1w粉  可以来找我抖音找我\n本人性格粘人爱吃醋占有欲强专一\n本人强项 会打游戏 会聊天 喜欢猫猫狗狗\n喜欢我可以来投喂QwQ\n\n#门槛妹 #萝莉控 #少女 https://t.co/danehj5ide"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T00:23:14.000Z",
+        "description": "防炸@qinyfn337187\n我是小 Q，喜欢我就给我打钱吧\n🚪88vx好友位掉落回复➕原味\n288解锁线下\n520/1314\n私信只回口令和互fo互转不闲聊\n会查主页成分回关，没回到的可以私信我呀\n提问箱⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "qinyfn337187"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qvq77v",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qvq77v",
+                "start": 0,
+                "url": "https://t.co/qEw2Yt5dij"
+              }
+            ]
+          }
+        },
+        "id": "1773143737423847424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124140755514278247",
+        "name": "Q",
+        "pinned_tweet_id": "2094994469296996457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773143737423847424/1771193278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023359610112151552/OkQwkcTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 146,
+          "like_count": 1684,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 1157
+        },
+        "url": "https://t.co/qEw2Yt5dij",
+        "username": "Fanqian77v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-23T09:24:21.000Z",
+        "description": "防走丢在这里↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+3l0daJln-QFkN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+3l0daJln-QFkN2Mx",
+                "start": 0,
+                "url": "https://t.co/1osrF8IDXd"
+              }
+            ]
+          }
+        },
+        "id": "286597890",
+        "is_identity_verified": false,
+        "location": "tg课表",
+        "most_recent_tweet_id": "2124131429504397625",
+        "name": "牙疼",
+        "pinned_tweet_id": "2124131429504397625",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117502232694497280/CtLXTeJy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 5,
+          "like_count": 47,
+          "listed_count": 2,
+          "media_count": 99,
+          "tweet_count": 149
+        },
+        "url": "https://t.co/1osrF8IDXd",
+        "username": "robertosalomone",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
